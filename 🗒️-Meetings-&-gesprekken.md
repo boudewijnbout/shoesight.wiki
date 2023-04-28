@@ -1,4 +1,4 @@
-## Kennismaking & briefing opdrachtgever 
+## 👋 Kennismaking & briefing opdrachtgever 
 
 > Datum: `19 april`
 
@@ -14,7 +14,7 @@ Zo werd het voor ons bijvoorbeeld duidelijk dat wij zelf een groot gedeelte van 
 
 <hr>
 
-## Eerste feedback sessie iteratie 1 (homepagina)
+## 💭 Eerste feedback sessie iteratie 1 (homepagina)
 
 > Datum: `26 april`
 
@@ -24,3 +24,6 @@ Zo werd het voor ons bijvoorbeeld duidelijk dat wij zelf een groot gedeelte van 
 
 ## Verslag
 
+Tijdens onze eerste feedback sessie met de opdrachtgever lieten wij onze verschillende prototypes zien die wij hadden gemaakt voor de homepagina. Dit deden wij in de pit in presentatievorm, hierbij liet iedereen zijn prototypes zien en werd er door ons uitgelegd hoe het prototype in elkaar zat. 
+
+Onze opdrachtgever zag in ieder prototype wel potentie en verbeterpunten en gaf ook duidelijke feedback op onze prototypes. Deze feedback was enorm bruikbaar voor onze nieuwe varianten van de homepagina die wij als groep samen hebben gemaakt.
