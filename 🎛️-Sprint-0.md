@@ -10,6 +10,19 @@ Onze debriefing: [Debriefing_shoesight_0.0.2.pdf](https://github.com/boudewijnbo
 
 <hr>
 
-### 🖥️ Tech stack
+## 🖥️ Tech stack
 
-Voor het kiezen van de tech stack voor dit project hebben wij verschillende frameworks en tools tegenover elkaar gezet en als groep gekeken naar de voor- en nadelen van alle frameworks en tools die wij zagen als mogelijke tech stacks.
+Voor het kiezen van de tech stack voor dit project hebben wij verschillende frameworks en tools tegenover elkaar gezet en als groep gekeken naar de voor- en nadelen van alle frameworks en tools die wij zagen als mogelijke tech stacks. De frameworks en tools die wij zagen als mogelijke opties waren de volgende:
+
+**Frameworks:**
+
+- `SvelteKit`
+- `NextJS`
+- `AstroJS`
+
+**Tools:**
+
+- `Prismic.IO`
+- `Hygraph`
+
+Het was voor ons niet direct een makkelijke keuze voor welke tools en frameworks wij zouden kiezen. Dit kwam doordat wij verschillende functionaliteiten van bijvoorbeeld SvelteKit zoals de scoped CSS enorm fijn vonden. Toch was SvelteKit naar onze mening niet de beste optie voor dit project, omdat wij hiermee niet de beste gebruikerservaring konden aanbieden. De gebruikerservaring die wij met NextJS en Prismic.IO konden aanbieden was veel beter, omdat wij in NextJS en Prismic.IO een applicatie kunnen bouwen die voor de opdrachtgever veel vrijheid geeft en voor de eindgebruiker een goede gebruikerservaring heeft. Beide waren binnen dit project enorm belangrijk.
