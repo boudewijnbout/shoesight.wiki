@@ -1,6 +1,15 @@
-# Kennismaking & briefing opdrachtgever 
+## Kennismaking & briefing opdrachtgever 
 
 > Datum: `19 april`
 
 > Tijd: `14:00` uur
 
+> Aanwezigen: `Finn`, `Shauri`, `Boudewijn`
+
+## Verslag
+
+Onze eerste meeting met onze opdrachtgever voor het project `SHOESIGHT` was voornamelijk bedoeld als kennismaking en als briefing om het project duidelijk te maken. Wij hadden voor de meeting al een aantal vragen naar onze opdrachtgever toegestuurd, zodat zij deze kon voorbereiden. Hierdoor verliep ook het gesprek soepeler en kregen wij de antwoorden die wij nodig hadden voor het schrijven van de debriefing.
+
+Zo werd het voor ons bijvoorbeeld duidelijk dat wij zelf een groot gedeelte van de huisstijl mochten bepalen en werden de verschillende pagina's van de webapplicatie uitgelegd.
+
+<hr>
