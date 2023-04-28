@@ -7,3 +7,9 @@ Uiteindelijk konden wij hier en daar wel informatie bedenken en uit beide docume
 Op `woensdag 19 april` hadden wij met onze opdrachtgever een meeting als kennismaking en de briefing. Tijdens deze meeting werden onze vragen over het project beantwoord. Hierdoor konden wij ons debriefingsdocument volledig invullen en opsturen naar onze opdrachtgever.
 
 Onze debriefing: [Debriefing_shoesight_0.0.2.pdf](https://github.com/boudewijnbout/shoesight/files/11354851/Debriefing_shoesight_0.0.2.pdf)
+
+<hr>
+
+### 🖥️ Tech stack
+
+Voor het kiezen van de tech stack voor dit project hebben wij verschillende frameworks en tools tegenover elkaar gezet en als groep gekeken naar de voor- en nadelen van alle frameworks en tools die wij zagen als mogelijke tech stacks.
