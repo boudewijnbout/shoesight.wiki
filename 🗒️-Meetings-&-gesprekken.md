@@ -13,3 +13,14 @@ Onze eerste meeting met onze opdrachtgever voor het project `SHOESIGHT` was voor
 Zo werd het voor ons bijvoorbeeld duidelijk dat wij zelf een groot gedeelte van de huisstijl mochten bepalen en werden de verschillende pagina's van de webapplicatie uitgelegd.
 
 <hr>
+
+## Eerste feedback sessie iteratie 1 (homepagina)
+
+> Datum: `26 april`
+
+> Tijd: `14:30` uur
+
+> Aanwezigen: `Finn`, `Shauri`, `Boudewijn`
+
+## Verslag
+
