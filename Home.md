@@ -2,7 +2,7 @@ Welkom bij de shoesight wiki!
 
 🗺 Vind je weg door deze wiki:
 
-* [🔎 Analyseren](https://github.com/boudewijnbout/lets-jam-webapplicatie/wiki/%F0%9F%94%8E-Analyseren)
+* [🎛️ Sprint 0](https://github.com/boudewijnbout/lets-jam-webapplicatie/wiki/%F0%9F%94%8E-Analyseren)
 
 
 🗺 Vind je weg door deze applicatie:
