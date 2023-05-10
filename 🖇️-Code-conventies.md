@@ -14,6 +14,12 @@ Wij hebben er als team voor gekozen om een structuur aan te houden voor onze bra
 
 Op het gebied van commits hebben wij er samen voor gekozen om gebruik te maken van `conventional commits`. Wij hebben hiervoor gekozen, omdat dit de commit messages netjes en overzichtelijk houd en dit ook bijdraagt aan het overzichtelijk houden van onze codebase.
 
+Zo zien onze commit messages er nu als volgt uit:
+
+> feat: Created footernav component
+
+> fix: Navbar overflow bug
+
 > Lees hier meer over [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
 
 ## Pull requests
