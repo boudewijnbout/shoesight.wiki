@@ -28,7 +28,9 @@ Tijdens onze eerste feedback sessie met de opdrachtgever lieten wij onze verschi
 
 Onze opdrachtgever zag in ieder prototype wel potentie en verbeterpunten en gaf ook duidelijke feedback op onze prototypes. Deze feedback was enorm bruikbaar voor onze nieuwe varianten van de homepagina die wij als groep samen hebben gemaakt.
 
-## Tweede feedbacksessie iteratie 1 (homepagina)
+<hr>
+
+## 💭 Tweede feedbacksessie iteratie 1 (homepagina)
 
 > Datum: `2 mei`
 
