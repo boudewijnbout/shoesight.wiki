@@ -16,11 +16,11 @@ Op het gebied van commits hebben wij er samen voor gekozen om gebruik te maken v
 
 Zo zien onze commit messages er nu als volgt uit:
 
-> feat: Created footernav component
+> `feat: Created footernav component`
 
-> fix: Navbar overflow bug
+> `fix: Navbar overflow bug`
 
-> Lees hier meer over [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
+Lees hier meer over [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
 
 ## Pull requests
 
