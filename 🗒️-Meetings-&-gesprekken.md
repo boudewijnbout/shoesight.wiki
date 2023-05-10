@@ -14,7 +14,7 @@ Zo werd het voor ons bijvoorbeeld duidelijk dat wij zelf een groot gedeelte van 
 
 <hr>
 
-## 💭 Eerste feedbacksessie iteratie 1 (homepagina)
+## 💭 Eerste feedback sessie iteratie 1 (homepagina)
 
 > Datum: `26 april`
 
@@ -30,7 +30,7 @@ Onze opdrachtgever zag in ieder prototype wel potentie en verbeterpunten en gaf 
 
 <hr>
 
-## 💭 Tweede feedbacksessie iteratie 1 (homepagina)
+## 💭 Tweede feedback sessie iteratie 1 (homepagina)
 
 > Datum: `2 mei`
 
@@ -39,3 +39,5 @@ Onze opdrachtgever zag in ieder prototype wel potentie en verbeterpunten en gaf 
 > Aanwezigen: `Finn`, `Shauri`, `Boudewijn`
 
 ## Verslag
+
+Tijdens deze tweede feedback sessie lieten wij de door ons gemaakte prototypes zien die wij aan de hand van de eerder gegeven feedback die wij ontvingen vanuit de eerste feedback sessie met onze opdrachtgever. Zo hadden wij in deze nieuwe prototypes bijvoorbeeld de gevraagde social media icons en zoekbalk voor alle artikelen op de website toegevoegd. Verder ontvingen wij tijdens deze meeting nieuwe feedback op onze nieuwe prototypes en hebben wij het op verzoek van de opdrachtgever nog even gehad over de tech-stack en de kosten hiervan.
