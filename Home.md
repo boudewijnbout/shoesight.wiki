@@ -3,6 +3,7 @@ Welkom bij de shoesight wiki!
 🗺 Vind je weg door deze wiki:
 
 * [🎛️ Sprint 0](https://github.com/boudewijnbout/shoesight/wiki/%F0%9F%8E%9B%EF%B8%8F-Sprint-0)
+* [ ](https://github.com/boudewijnbout/shoesight/wiki/%F0%9F%97%92%EF%B8%8F-Meetings-&-gesprekken)
 
 
 🗺 Vind je weg door deze applicatie:
