@@ -29,3 +29,7 @@ Hierdoor zien de namen van onze pull requests er zo uit:
 > `25 - create footernav component`
 
 > `20 - create hightlightartcilelarge component`
+
+## Comments
+
+Comments zijn voor ons enorm belangrijk binnen dit project, maar wij hebben als team wel afgesproken dat wij het gebruik van comments proberen te minimaliseren behalve als een comment echt nodig is. Dit betekend dat wij proberen om logische of vooruitstrevende zaken in onze code niet te commenten. Wij proberen alleen de code te commenten als er echt een uitleg nodig is omdat de code dusdanig ingewikkeld is.
