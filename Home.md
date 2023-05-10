@@ -4,6 +4,7 @@ Welkom bij de shoesight wiki!
 
 * [🎛️ Sprint 0](https://github.com/boudewijnbout/shoesight/wiki/%F0%9F%8E%9B%EF%B8%8F-Sprint-0)
 * [🗒️ Meetings & gesprekken ](https://github.com/boudewijnbout/shoesight/wiki/%F0%9F%97%92%EF%B8%8F-Meetings-&-gesprekken)
+* [ ](https://github.com/boudewijnbout/shoesight/wiki/%F0%9F%96%87%EF%B8%8F-Code-conventies)
 
 
 🗺 Vind je weg door deze applicatie:
