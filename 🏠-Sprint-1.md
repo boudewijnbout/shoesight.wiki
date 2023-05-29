@@ -23,7 +23,7 @@ Voordat wij als team de verschillende job stories gingen verdelen voegde Boudewi
 
 Toen wij de taken eenmaal hadden verdeeld begon iedereen zijn job stories te bouwen in de applicatie. Zo begon Finn met het bouwen van de header, Shauri met de "nieuw" slice en Boudewijn met het maken van de "highlightsSlice". De meeste job stories die wij in deze sprint moesten bouwen bestonden uit globale componenten, zoals de header, footer, andere kleine componenten die vaker terug zouden komen op de homepagina en wij moesten een aantal `slices` maken voor de homepagina. Een slice bestond eigenlijk puur uit een apart component waarin de data uit ons headless-cms (prismic.io) werd getoond. 
 
-Alle door ons gemaakte slices samen vormen dan de homepagina als een geheel.
+Het stylen van een slice stelde ook niet veel voor. Wij maakte hiervoor gebruik van de ingebouwde CSS modules van NextJS. Hierdoor is het mogelijk om een apart CSS bestand te maken voor in ons geval iedere slice en/of component van de applicatie.
 
 Zie hieronder een voorbeeld van hoe een slice er in code uitziet:
 
@@ -71,6 +71,78 @@ const NieuwSlice = ({ slice }) => {
 
 export default NieuwSlice;
 ```
+
+Zie hieronder ook de bijbehorende CSS code van deze slice:
+
+```css
+.nieuw {
+	display: flex;
+	flex-direction: column;
+}
+
+/* Section title */
+.nieuw h3 {
+	font-size: 1.15rem;
+}
+
+/* Horizontal scroll wrapper */
+.nieuw div {
+	margin-top: 1rem;
+	display: flex;
+	flex-direction: row;
+	gap: 1.5rem;
+        overscroll-behavior-x:contain;
+        scroll-snap-type: x mandatory;
+        overflow: scroll;
+}
+
+/* Disable horizontal scrollbar */
+.nieuw div::-webkit-scrollbar {
+        display: none;
+}
+
+/* Article */
+.nieuw article {
+	display: flex;
+	flex-direction: column;
+}
+
+/* Article featured image */
+.nieuw picture {
+	width: 15rem;
+	height: 10rem;
+	position: relative;
+	margin-bottom: 0.75rem;
+}
+
+.nieuw img {
+	width: inherit;
+	height: inherit;
+	object-fit: cover;
+	border-radius: 10px;
+        scroll-snap-align: start;
+	border: 1px solid var(--border-color);
+}
+
+/* Article title */
+.nieuw h4 {
+	margin-bottom: 0.75rem;
+}
+
+/* Article description */
+.nieuw p {
+	font-size: 0.95rem;
+	font-family: "Cormorant";
+}
+
+/* Media querys */
+@media (min-width: 75rem) {
+	.nieuw picture {
+		width: 100%;
+		height: 12rem;
+	}
+}
+``` 
 
 Doordat wij onze applicatie op deze wijze opbouwde met herbruikbare componenten en slices is de website enorm aanpasbaar geworden voor de opdrachtgever en is het voor ons als ontwikkelaars makkelijk om nieuwe slices toe te voegen waarmee onze opdrachtgever de site kan veranderen / vernieuwen.
 
