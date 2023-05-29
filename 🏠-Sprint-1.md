@@ -146,3 +146,13 @@ Zie hieronder ook de bijbehorende CSS code van deze slice:
 
 Doordat wij onze applicatie op deze wijze opbouwde met herbruikbare componenten en slices is de website enorm aanpasbaar geworden voor de opdrachtgever en is het voor ons als ontwikkelaars makkelijk om nieuwe slices toe te voegen waarmee onze opdrachtgever de site kan veranderen / vernieuwen.
 
+<hr>
+
+## 📤 Integreren
+
+Het integreren van dit project was vrij gemakkelijk om op te zetten. Wij kozen ervoor om tijdens de ontwikkeling van dit project `Vercel` te gebruiken, zodat wij een live URL hadden waarop wij konden testen en de opdrachtgever voortgang konden laten zien. 
+
+<hr>
+
+## 🔬 Testen
+
