@@ -23,6 +23,8 @@ Voordat wij als team de verschillende job stories gingen verdelen voegde Boudewi
 
 Toen wij de taken eenmaal hadden verdeeld begon iedereen zijn job stories te bouwen in de applicatie. Zo begon Finn met het bouwen van de header, Shauri met de "nieuw" slice en Boudewijn met het maken van de "highlightsSlice". De meeste job stories die wij in deze sprint moesten bouwen bestonden uit globale componenten, zoals de header, footer, andere kleine componenten die vaker terug zouden komen op de homepagina en wij moesten een aantal `slices` maken voor de homepagina. Een slice bestond eigenlijk puur uit een apart component waarin de data uit ons headless-cms (prismic.io) werd getoond. 
 
+Alle door ons gemaakte slices samen vormen dan de homepagina als een geheel.
+
 Zie hieronder een voorbeeld van hoe een slice er in code uitziet:
 
 ```js
