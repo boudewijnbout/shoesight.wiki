@@ -44,6 +44,21 @@ Tijdens deze tweede feedback sessie lieten wij de door ons gemaakte prototypes z
 
 <hr>
 
+## 📌 Sprint review 1
+
+> Datum: `17 mei`
+
+> Tijd: `13:00` uur
+
+> Aanwezigen: `Finn`, `Shauri`, `Boudewijn`
+
+## Verslag
+
+Tijdens deze sprint review hebben wij als team samen naar het projectboard gekeken en gekeken welke issues er waren afgerond, welke niet en welke er nog open stonden. Hierbij maakte wij voor de volgende sprint dan een indeling aan de hand van deze issues. Verder had iedereen ook de kans om feedback op het presteren van het team te geven en andere zaken te bespreken.
+
+<hr>
+
+
 ## 💭 Derde feedback sessie iteratie 1 (homepagina)
 
 > Datum: `24 mei`
