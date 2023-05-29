@@ -56,6 +56,13 @@ Tijdens deze tweede feedback sessie lieten wij de door ons gemaakte prototypes z
 
 Tijdens deze sprint review hebben wij als team samen naar het projectboard gekeken en gekeken welke issues er waren afgerond, welke niet en welke er nog open stonden. Hierbij maakte wij voor de volgende sprint dan een indeling aan de hand van deze issues. Verder had iedereen ook de kans om feedback op het presteren van het team te geven en andere zaken te bespreken.
 
+Tijdens deze sprint zijn de volgende issues afgehandeld:
+
+- [Load article data - Issue 28](https://github.com/boudewijnbout/shoesight/issues/28)
+- [Create nieuw article component - Issue 18](https://github.com/boudewijnbout/shoesight/issues/18)
+- [Create label component - Issue 26](https://github.com/boudewijnbout/shoesight/issues/26)
+- [Make nieuwSlice more like design - Issue 34](https://github.com/boudewijnbout/shoesight/issues/34) 
+
 <hr>
 
 
@@ -70,3 +77,24 @@ Tijdens deze sprint review hebben wij als team samen naar het projectboard gekek
 ## Verslag
 
 Tijdens deze feedback sessie lieten wij de live applicatie zien die wij hadden gemaakt aan de hand van de eerder gemaakte schetsen en prototypes. De opdrachtgever gaf hier en daar nog wat aanvullende feedback, maar was voor het overgrote gedeelte enorm blij. Wij hebben verder nog met de opdrachtgever besproken wat wij in de volgende iteratie gaan doen en wat hierbij de logische vervolgstappen zijn. Hieruit kwam een nieuwe meeting afspraak voort waarin wij de schetsen en prototypes gaan laten zien die horen bij de nieuwe iteratie. 
+
+<hr>
+
+## 📌 Sprint review 2
+
+> Datum: `25 mei`
+
+> Tijd: `13:00` uur
+
+> Aanwezigen: `Finn`, `Shauri`, `Boudewijn`
+
+## Verslag
+
+Tijdens deze sprint review hebben wij als team samen naar het projectboard gekeken en gekeken welke issues er waren afgerond, welke niet en welke er nog open stonden. Hierbij maakte wij voor de volgende sprint dan een indeling aan de hand van deze issues. Verder had iedereen ook de kans om feedback op het presteren van het team te geven en andere zaken te bespreken.
+
+Tijdens deze sprint zijn de volgende issues afgehandeld:
+
+- [Create header component - Issue 15](https://github.com/boudewijnbout/shoesight/issues/15)
+- [Create searchbar component - Issue 16](https://github.com/boudewijnbout/shoesight/issues/16)
+- [Rework header components - Issue 42](https://github.com/boudewijnbout/shoesight/issues/42)
+- [Create highlights slice - Issue 19](https://github.com/boudewijnbout/shoesight/issues/19)
