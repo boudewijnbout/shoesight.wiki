@@ -41,3 +41,17 @@ Onze opdrachtgever zag in ieder prototype wel potentie en verbeterpunten en gaf 
 ## Verslag
 
 Tijdens deze tweede feedback sessie lieten wij de door ons gemaakte prototypes zien die wij aan de hand van de eerder gegeven feedback die wij ontvingen vanuit de eerste feedback sessie met onze opdrachtgever. Zo hadden wij in deze nieuwe prototypes bijvoorbeeld de gevraagde social media icons en zoekbalk voor alle artikelen op de website toegevoegd. Verder ontvingen wij tijdens deze meeting nieuwe feedback op onze nieuwe prototypes en hebben wij het op verzoek van de opdrachtgever nog even gehad over de tech-stack en de kosten hiervan.
+
+<hr>
+
+## 💭 Derde feedback sessie iteratie 1 (homepagina)
+
+> Datum: `24 mei`
+
+> Tijd: `11:00` uur
+
+> Aanwezigen: `Finn`, `Shauri`, `Boudewijn`
+
+## Verslag
+
+Tijdens deze feedback sessie lieten wij de live applicatie zien die wij hadden gemaakt aan de hand van de eerder gemaakte schetsen en prototypes. De opdrachtgever gaf hier en daar nog wat aanvullende feedback, maar was voor het overgrote gedeelte enorm blij. Wij hebben verder nog met de opdrachtgever besproken wat wij in de volgende iteratie gaan doen en wat hierbij de logische vervolgstappen zijn. Hieruit kwam een nieuwe meeting afspraak voort waarin wij de schetsen en prototypes gaan laten zien die horen bij de nieuwe iteratie. 
