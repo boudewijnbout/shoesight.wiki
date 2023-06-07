@@ -12,6 +12,11 @@ Zie hier een aantal links die wij als voorbeeld kregen van onze opdrachtgever:
 
 ## ✏️ Ontwerpen
 
+### Figma schetsen Shauri 
+https://www.figma.com/file/JnO0C50xkAjyBEdKHXpUAd/Shoesight?type=design&node-id=0-1&t=FIkB1r5q879SIwli-0
+https://www.figma.com/file/h1uO6uR5KTC5DCAN1CXEmq/Untitled?type=design&t=FIkB1r5q879SIwli-0
+https://www.figma.com/file/q7cL4ufAmwBv653EyGiSBa/Shoesight-detailpage?type=design&t=FIkB1r5q879SIwli-0
+
 
 <hr>
 
