@@ -25,4 +25,13 @@ Voor het kiezen van de tech stack voor dit project hebben wij verschillende fram
 - `Prismic.IO`
 - `Hygraph`
 
-Het was voor ons niet direct een makkelijke keuze voor welke tools en frameworks wij zouden kiezen. Dit kwam doordat wij verschillende functionaliteiten van bijvoorbeeld SvelteKit zoals de scoped CSS enorm fijn vonden. Toch was SvelteKit naar onze mening niet de beste optie voor dit project, omdat wij hiermee niet de beste gebruikerservaring konden aanbieden. De gebruikerservaring die wij met NextJS en Prismic.IO konden aanbieden was veel beter, omdat wij in NextJS en Prismic.IO een applicatie kunnen bouwen die voor de opdrachtgever veel vrijheid geeft en voor de eindgebruiker een goede gebruikerservaring heeft. Beide waren binnen dit project enorm belangrijk.
+Wij hebben als techstack voor dit project gekozen om `NextJS` en `Prismic.io` te gebruiken. Hieronder leggen wij uit waarom wij deze keuze hebben gemaakt en wat dit voor de verschillende betrokken personen binnen ons project inhield.
+
+**Eindgebruiker**
+
+Onze keuze om sveltekit over te slaan en Next.js te gebruiken is omdat Next.js ons mogelijkheden aanbied die ervoor zorgen dat de website veel sneller werkt dan als wij voor Sveltekit hadden gekozen. Ten eerste word er in de website veel afbeeldingen gebruikt. Next heeft NextImages die ervoor zorgen dat afbeeldingen optimized worden. Verder gebruiken wij ISR wat ervoor zorgt dat alleen wat aangepast word opnieuw gebuild word. 
+
+
+**Opdrachtgever**
+
+Om rekening houden met de opdrachtgever hebben wij ook bewust voor Next gekozen. Dit omdat wij Next in combinatie met prismic gaan gebruiken. Onze keuze naar Prismic had een paar reden. Ten eerste is het een gebruiksvriendelijke cms met een heldere interface, iemand zonder technische ervaring zou makkelijk het cms kunnen gebruiken. Verder wouden wij de slicemachine gaan gebruiken zodat de opdrachtgever controle heeft over de aanpasbaarheid van de website. Elke slice kan veranderd worden van plaats in de website. De slicemachine kan alleen met Next en een paar andere frameworks gebruikt worden, helaas viel sveltekit en astro niet hieronder. 
