@@ -10,7 +10,7 @@ Een aantal van de opgepakte issues:
 - [Create nieuw article component - Issue 18](https://github.com/boudewijnbout/shoesight/issues/18)
 - [Create label component - Issue 26](https://github.com/boudewijnbout/shoesight/issues/26)
 - [Make nieuwSlice more like design - Issue 34](https://github.com/boudewijnbout/shoesight/issues/34) 
-- [Create nieuwSlice](https://github.com/boudewijnbout/shoesight/issues/17)
+- [Create nieuwSlice - Issue 17](https://github.com/boudewijnbout/shoesight/issues/17)
 
 <hr>
 
