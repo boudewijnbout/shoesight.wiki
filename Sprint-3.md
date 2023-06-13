@@ -18,4 +18,4 @@ Een aantal van de opgepakte issues:
 
 ## Analyseren
 
-In deze sprint hebben wij no
+In deze sprint hebben wij issues die wij niet hebben kunnen afronden meegenomen, daarnaast zijn er ook weer nieuwe issues bijgekomen waaran we in deze sprint hebben gewerkt. Om te weten wat wij precies vanuit de vorige sprint moeten meenemen hebben wij een sprint review gehouden aan het eind van de vorige sprint. 
