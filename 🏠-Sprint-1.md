@@ -37,6 +37,12 @@ Zie hier een aantal links die wij als voorbeeld kregen van onze opdrachtgever:
 <img height="400" src="https://github.com/boudewijnbout/shoesight/blob/4c3afa93133c0659a56ae57a9de81b86a9994f95/docs/IMG_0949.jpg">
 
 **Finn**:
+![Schets 1](https://github.com/boudewijnbout/shoesight/assets/26089533/c8161f60-c3ea-4346-8140-8d2dae1462d5)
+
+<img height="400" alt="Schets 1" src="https://github.com/boudewijnbout/shoesight/assets/26089533/c8161f60-c3ea-4346-8140-8d2dae1462d5">
+
+
+
 
 **Shauri**:
 
