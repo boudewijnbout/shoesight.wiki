@@ -24,4 +24,46 @@ In deze sprint hebben wij issues die wij niet hebben kunnen afronden meegenomen,
 
 In deze sprint werd er een nieuw issue opgepakt namelijk de fun stuff slice. Tijdens het nakijken van de pull request zijn wij erachter gekomen dat het design dat ontworpen was voor de funstuff section niet responsive was te krijgen met de afbeelding en tekst. Dit hebben wij gecommuniceerd aan de opdrachtgever en was het nodig om voor deze issue een stap terug te en deze section opnieuw te gaan ontwerpen. 
 
+Voorbeeld van de funstuff slice code: 
+
+```
+import { PrismicRichText } from "@prismicio/react";
+import { PrismicNextImage } from "@prismicio/next";
+import styles from "../../styles/slices/funstuffSlice.module.css";
+import Label from "@/components/Label";
+
+/**
+ * @typedef {import("@prismicio/client").Content.FunstuffSliceSlice} FunstuffSliceSlice
+ * @typedef {import("@prismicio/react").SliceComponentProps<FunstuffSliceSlice>} FunstuffSliceProps
+ * @param {FunstuffSliceProps}
+ */
+const FunstuffSlice = ({ slice }) => {
+  const articles = slice.items.map((obj) => obj.article_link.data);
+
+  return (
+    <section className={styles.section}>
+      <PrismicRichText field={slice.primary.title} />
+
+      <div className={styles.funstuffContainer}>
+        {articles.map((article) => {
+          return (
+            <article key={article.uid} className={styles.article}>
+              <picture>
+                <PrismicNextImage field={article.featuredimage} />
+              </picture>
+              <Label title={article.label[0].text} />
+              <div>
+                <h4>{article.title[0].text}</h4>
+                <PrismicRichText field={article.shortdescription} />
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </section>
+  );
+};
+
+export default FunstuffSlice;
+```
 
