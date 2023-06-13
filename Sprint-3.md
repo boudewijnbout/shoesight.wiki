@@ -18,3 +18,4 @@ Een aantal van de opgepakte issues:
 
 ## Analyseren
 
+In deze sprint hebben wij no
