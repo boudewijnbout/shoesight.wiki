@@ -1,7 +1,7 @@
 
 > Startdatum: `5 juni`
 
-> Duur: `5 dagen`
+> Duur: `1 week`
 
 Een aantal van de opgepakte issues:
 
