@@ -4,12 +4,13 @@
 
 > Duur: `1 week`
 
-Opgepakte issues:
+Een aantal van de opgepakte issues:
 
 - [Load article data - Issue 28](https://github.com/boudewijnbout/shoesight/issues/28)
 - [Create nieuw article component - Issue 18](https://github.com/boudewijnbout/shoesight/issues/18)
 - [Create label component - Issue 26](https://github.com/boudewijnbout/shoesight/issues/26)
 - [Make nieuwSlice more like design - Issue 34](https://github.com/boudewijnbout/shoesight/issues/34) 
+- [Create nieuwSlice](https://github.com/boudewijnbout/shoesight/issues/17)
 
 <hr>
 
@@ -199,4 +200,4 @@ Het integreren van dit project was vrij gemakkelijk om op te zetten. Wij kozen e
 
 ## 🔬 Testen
 
-Het testen van kleinere taken binnen ons project deden wij aan de hand van een aantal primaire onderwerpen. Performance, toegankelijkheid, net- en leesbaarheid van de code en de samenhang met de rest van het project.
+Het testen van kleinere taken binnen ons project deden wij aan de hand van een aantal primaire onderwerpen. Performance, toegankelijkheid, net- en leesbaarheid van de code en de samenhang met de rest van het project. Er was 
