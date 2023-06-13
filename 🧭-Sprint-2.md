@@ -226,4 +226,4 @@ Om de afgemaakte issues van deze tweede sprint te integreren in de `main` branch
 
 ## 🔬 Testen
 
-In deze sprint is de header veel getest op gebruiksgemak, toegankelijkheid door bijvoorbeeld te navigeren met een toetsenbord en voornamelijk ook hoe de code was verbeterd ten opzichte van de oude header, omdat wij natuurlijk een refactor voor de header hadden doorgevoerd.
+Het testen tijdens deze sprint ging praktisch hetzelfde als in de vorige sprint, omdat wij nog bezig waren met het maken van globale/lokale componenten en slices die goed lokaal te testen waren als een teamgenoot een pull-request had aangemaakt.
