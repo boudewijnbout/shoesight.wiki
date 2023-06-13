@@ -72,6 +72,11 @@ export default FunstuffSlice;
 
 Zoals eerder aangegeven was er een re design nodig voor deze section. Wij hebben een aantal figma schetsen gemaakt om dit aan de opdrachtgever te laten zien. Uiteindelijk zijn we samen met de opdrachtgever na het bekijken van een aantal websites tot een ontwerp gekomen voor een nieuwe design van de funstuff section.
 
+Ontwerpen voor re design: https://www.figma.com/file/g4Hj2KtPMhCTbo1tmigKzV/Shoesight-fun-stuff-section?type=design&node-id=0-1&t=2qP3VJbGOnwvRYO5-0
+
+Uitgangspunt re design: 
+
+
 ## Integreren 
 
 ## Testen 
