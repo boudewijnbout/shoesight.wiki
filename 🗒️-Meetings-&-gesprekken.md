@@ -114,3 +114,27 @@ Tijdens deze sprint zijn de volgende issues afgehandeld:
 Tijdens deze meeting met onze opdrachtgever hebben wij verschillende prototypes voor een artikel detailpagina laten zien en onze opdrachtgever koos er één uit. Na deze meeting hebben wij deze detailpagina ingepland en zijn wij deze gaan bouwen.
 
 <hr>
+
+## 📌 Sprint review 3
+
+> Datum: `2 juni`
+
+> Tijd: `13:00` uur
+
+> Aanwezigen: `Finn`, `Shauri`, `Boudewijn`
+
+## Verslag
+
+Tijdens deze sprint review hebben wij als team samen naar het projectboard gekeken en gekeken welke issues er waren afgerond, welke niet en welke er nog open stonden. Hierbij maakte wij voor de volgende sprint dan een indeling aan de hand van deze issues. Verder had iedereen ook de kans om feedback op het presteren van het team te geven en andere zaken te bespreken.
+
+Tijdens deze sprint zijn de volgende issues afgehandeld:
+
+- [Create fun stuff slice - Issue 22](https://github.com/boudewijnbout/shoesight/issues/22)
+- [Change label to new names - Issue 47](https://github.com/boudewijnbout/shoesight/issues/47)
+- [Mobile nav overflow - Issue 48](https://github.com/boudewijnbout/shoesight/issues/48)
+- [Improve nieuw section - Issue 51](https://github.com/boudewijnbout/shoesight/issues/51)
+- [Increase logo font-size - Issue 53](https://github.com/boudewijnbout/shoesight/issues/53)
+- [Implement ISR with SSG - Issue 54](https://github.com/boudewijnbout/shoesight/issues/54)
+- [Label size and padding fix - Issue 62](https://github.com/boudewijnbout/shoesight/issues/62) 
+
+<hr>
