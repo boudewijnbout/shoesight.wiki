@@ -16,7 +16,7 @@ Een aantal van de opgepakte issues:
 
 ## 🔎 Analyseren
 
-
+In deze tweede sprint zijn wij voornamelijk bezig geweest met het verder uitwerken van de homepagina. Hier waren wij namelijk in de eerste sprint al mee begonnen, maar hadden wij nog niet volledig af kunnen ronden in de week die waarvoor sprint 1 stond ingepland.
 
 <hr>
 
