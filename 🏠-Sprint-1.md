@@ -16,15 +16,30 @@ Zie hier een aantal links die wij als voorbeeld kregen van onze opdrachtgever:
 
 **Boudewijn**: 
 
-<img width="400" src="https://github.com/boudewijnbout/shoesight/blob/2a489467182ff86ace15bc6b87c8ea5d712407d2/docs/IMG_0948.jpg">
+<img height="400" src="https://github.com/boudewijnbout/shoesight/blob/2a489467182ff86ace15bc6b87c8ea5d712407d2/docs/IMG_0948.jpg">
 
-<img width="400" src="https://github.com/boudewijnbout/shoesight/blob/4c3afa93133c0659a56ae57a9de81b86a9994f95/docs/IMG_0949.jpg">
+<img height="400" src="https://github.com/boudewijnbout/shoesight/blob/4c3afa93133c0659a56ae57a9de81b86a9994f95/docs/IMG_0949.jpg">
 
-### Figma schetsen Shauri 
-https://www.figma.com/file/JnO0C50xkAjyBEdKHXpUAd/Shoesight?type=design&node-id=0-1&t=FIkB1r5q879SIwli-0
-https://www.figma.com/file/h1uO6uR5KTC5DCAN1CXEmq/Untitled?type=design&t=FIkB1r5q879SIwli-0
-https://www.figma.com/file/q7cL4ufAmwBv653EyGiSBa/Shoesight-detailpage?type=design&t=FIkB1r5q879SIwli-0
+**Finn**:
 
+**Shauri**:
+
+### 💻 Figma prototypes
+
+**Boudewijn**:
+
+- [Prototype 1](https://www.figma.com/proto/1GyzsnhC7Qi6a8lG1acGMG/Shoesight-platform?type=design&node-id=1-2&scaling=scale-down-width&page-id=0%3A1)
+- [Prototype 2](https://www.figma.com/proto/1GyzsnhC7Qi6a8lG1acGMG/Shoesight-platform?type=design&node-id=39-16&scaling=scale-down-width&page-id=0%3A1)
+- [Prototype 3](https://www.figma.com/proto/1GyzsnhC7Qi6a8lG1acGMG/Shoesight-platform?type=design&node-id=115-2&scaling=scale-down-width&page-id=0%3A1)
+- [Prototype 4](https://www.figma.com/proto/1GyzsnhC7Qi6a8lG1acGMG/Shoesight-platform?type=design&node-id=456-2&scaling=scale-down-width&page-id=0%3A1)
+
+**Finn**:
+
+**Shauri**:
+
+- [Prototype 1](https://www.figma.com/file/JnO0C50xkAjyBEdKHXpUAd/Shoesight?type=design&node-id=0-1&t=FIkB1r5q879SIwli-0) 
+- [Prototype 2](https://www.figma.com/file/h1uO6uR5KTC5DCAN1CXEmq/Untitled?type=design&t=FIkB1r5q879SIwli-0)
+- [Prototype 3](https://www.figma.com/file/q7cL4ufAmwBv653EyGiSBa/Shoesight-detailpage?type=design&t=FIkB1r5q879SIwli-0) 
 
 <hr>
 
