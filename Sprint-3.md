@@ -16,11 +16,13 @@ Een aantal van de opgepakte issues:
 
 <hr>
 
-## Analyseren
+## 🔎 Analyseren
 
 In deze sprint hebben wij issues die wij niet hebben kunnen afronden meegenomen, daarnaast zijn er ook weer nieuwe issues bijgekomen waaran we in deze sprint hebben gewerkt. Om te weten wat wij precies vanuit de vorige sprint moeten meenemen hebben wij een sprint review gehouden aan het eind van de vorige sprint. 
 
-## Bouwen 
+<hr>
+
+## 🔧 Bouwen 
 
 In deze sprint werd er een nieuw issue opgepakt namelijk de fun stuff slice. Tijdens het nakijken van de pull request zijn wij erachter gekomen dat het design dat ontworpen was voor de funstuff section niet responsive was te krijgen met de afbeelding en tekst. Dit hebben wij gecommuniceerd aan de opdrachtgever en was het nodig om voor deze issue een stap terug te en deze section opnieuw te gaan ontwerpen. 
 
@@ -68,6 +70,8 @@ const FunstuffSlice = ({ slice }) => {
 
 export default FunstuffSlice;
 ```
+<hr>
+
 ## Ontwerpen
 
 Zoals eerder aangegeven was er een re design nodig voor de funstuff section. Wij hebben een aantal figma schetsen gemaakt om dit aan de opdrachtgever te laten zien. Uiteindelijk zijn we samen met de opdrachtgever na het bekijken van een aantal websites tot een ontwerp gekomen voor een nieuwe design van de funstuff section.
@@ -76,10 +80,13 @@ Ontwerpen voor re design: https://www.figma.com/file/g4Hj2KtPMhCTbo1tmigKzV/Shoe
 
 Uitgangspunt re design: 
 
+<hr>
 
-## Integreren 
+## 📤 Integreren 
 
-## Testen 
+<hr>
+
+## 🔬 Testen 
 
 Elk issue werd gecheckt door middel van een pull request. Daarnaast hebben wij in het team afgesproken om de issue lokaal te testen omdat je dan daadwerkelijk kan zien wat er veranderd is en of er nog dingen zijn die aangepast moeten worden.
 
