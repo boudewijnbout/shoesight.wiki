@@ -24,6 +24,8 @@ In deze sprint hebben wij issues die wij niet hebben kunnen afronden meegenomen,
 
 In deze sprint werd er een nieuw issue opgepakt namelijk de fun stuff slice. Tijdens het nakijken van de pull request zijn wij erachter gekomen dat het design dat ontworpen was voor de funstuff section niet responsive was te krijgen met de afbeelding en tekst. Dit hebben wij gecommuniceerd aan de opdrachtgever en was het nodig om voor deze issue een stap terug te en deze section opnieuw te gaan ontwerpen. 
 
+Daarnaast hebben wij in deze sprint ISR toegepast in SSG. Dit is een implementatie dat ervoor zorgt dat niet onze gehele website opnieuw gebuild word bij het aanpassen van een section. Alleen wat aangepast is word veranderd. Dit zorgt ervoor dat onze performance van de website veel sneller word dan als we dit niet hadden toegepast.
+
 Voorbeeld van de funstuff slice code: 
 
 ```js
@@ -68,4 +70,4 @@ export default FunstuffSlice;
 ```
 ## Ontwerpen
 
-Zoals eerder aangegeven
+Zoals eerder aangegeven was er een re design nodig voor deze section. Wij hebben een aantal figma schetsen gemaakt om dit aan de opdrachtgever te laten zien. Uiteindelijk zijn we samen met de opdrachtgever na het bekijken van een aantal websites tot een ontwerp gekomen voor een nieuwe design van de funstuff section.
