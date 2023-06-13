@@ -76,4 +76,5 @@ Zoals eerder aangegeven was er een re design nodig voor deze section. Wij hebben
 
 ## Testen 
 
+Elk issue werd gecheckt door middel van een pull request. Daarnaast hebben wij in het team afgesproken om de issue lokaal te testen omdat je dan daadwerkelijk kan zien wat er veranderd is en of er nog dingen zijn die aangepast moeten worden.
 
