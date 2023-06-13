@@ -98,3 +98,19 @@ Tijdens deze sprint zijn de volgende issues afgehandeld:
 - [Create searchbar component - Issue 16](https://github.com/boudewijnbout/shoesight/issues/16)
 - [Rework header components - Issue 42](https://github.com/boudewijnbout/shoesight/issues/42)
 - [Create highlights slice - Issue 19](https://github.com/boudewijnbout/shoesight/issues/19)
+
+<hr>
+
+## 💭 Algemene meeting opdrachtgever (detailpagina)
+
+> Datum: `29 mei`
+
+> Tijd: `11:00` uur
+
+> Aanwezigen: `Finn`, `Shauri`, `Boudewijn`
+
+## Verslag
+
+Tijdens deze meeting met onze opdrachtgever hebben wij verschillende prototypes voor een artikel detailpagina laten zien en onze opdrachtgever koos er één uit. Na deze meeting hebben wij deze detailpagina ingepland en zijn wij deze gaan bouwen.
+
+<hr>
