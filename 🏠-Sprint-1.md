@@ -51,8 +51,8 @@ Zie hier een aantal links die wij als voorbeeld kregen van onze opdrachtgever:
 
 **Finn**:
 - [Prototype 1](https://www.figma.com/proto/uoSOv7mVdAJlXACuXDnJ4E/Shoesight?type=design&node-id=7-2&scaling=min-zoom&page-id=0%3A1)
--[Prototype 2](https://www.figma.com/proto/uoSOv7mVdAJlXACuXDnJ4E/Shoesight?type=design&node-id=7-3&scaling=min-zoom&page-id=0%3A1)
--[Prototype 3](https://www.figma.com/proto/uoSOv7mVdAJlXACuXDnJ4E/Shoesight?type=design&node-id=48-4&scaling=min-zoom&page-id=0%3A1)
+- [Prototype 2](https://www.figma.com/proto/uoSOv7mVdAJlXACuXDnJ4E/Shoesight?type=design&node-id=7-3&scaling=min-zoom&page-id=0%3A1)
+- [Prototype 3](https://www.figma.com/proto/uoSOv7mVdAJlXACuXDnJ4E/Shoesight?type=design&node-id=48-4&scaling=min-zoom&page-id=0%3A1)
 
 **Shauri**:
 
