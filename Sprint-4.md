@@ -34,7 +34,206 @@ Voor de searchbar component heeft Finn een Figma design gemaakt omdat het om een
 
 ## 🔧 Bouwen
 
-Deze sprint hebben we gewerkt aan een aantal bugfixes en hebben we feedback verwerkt van de opdrachtgever (Issue 92). Ook is ervoor gezorgd dat er maar één dropdown tegelijkertijd uitgeklapt kan zijn. Ook hebben we ervoor gezorgd dat de searchbar werkt. Je kunt nu zoeken naar titels van artikelen en ook filteren op categorie. Zie hieronder een paar code snippets:
+Deze sprint hebben we gewerkt aan een aantal bugfixes en hebben we feedback verwerkt van de opdrachtgever. Zo is ervoor gezorgd dat er maar één dropdown tegelijkertijd uitgeklapt kan zijn op. Ook hebben we ervoor gezorgd dat de searchbar werkt. Je kunt nu zoeken naar titels van artikelen en ook filteren op categorie. Zie hieronder een paar code snippets:
+
+Hide dropdown when selecting another
+
+```
+import styles from "@/styles/components/header/Dropdown.module.css";
+
+import { useState, useEffect } from "react";
+
+const Dropdown = ({ children, title, openDropdown, setOpenDropdown }) => {
+  const isOpen = openDropdown === title;  
+
+  const toggleDropdown = () => {
+    setOpenDropdown(isOpen ? null : title)
+  } 
+
+  return (
+    <>
+
+      <div className={styles.dropdownContainer}>
+
+        {/* Toggle dropdown btn */}
+        <button className={styles.dropdownBtn} onClick={toggleDropdown}>
+          {title}
+        </button>
+
+        {/* Dropdown menu */}
+        <ul className={isOpen ? styles.dropdownVisible : styles.dropdownHidden}>
+          {children}
+        </ul>
+      </div>
+    </>
+  );
+};
+
+export default Dropdown;
+```
+
+
+SearchResults page
+
+```
+import styles from "@/styles/components/header/Searchbar.module.css";
+import { useState } from "react";
+import { useRouter } from "next/router";
+const SearchBar = ({ onSubmit }) => {
+  const router = useRouter();
+  const [searchTerm, setSearchTerm] = useState("");
+
+  const handleSearch = (e) => {
+    e.preventDefault();
+    const searchQuery = e.target.search.value;
+    router.push({
+      pathname: "/search-results",
+      query: { query: searchQuery },
+    });
+  };
+
+  return (
+    <>
+      <form className={styles.searchBar} onSubmit={handleSearch}>
+        <input
+          type="search"
+          name="search"
+          placeholder="Artikelen zoeken..."
+          onChange={(event) => {
+            setSearchTerm(event.target.value);
+          }}
+        />
+      </form>
+    </>
+  );
+};
+
+export default SearchBar;
+```
+
+```
+import { PrismicNextImage } from "@prismicio/next";
+import { createClient } from "../../../prismicio";
+import { PrismicRichText } from "@prismicio/react";
+import Label from "@/components/Label";
+import styles from "../../styles/pages/searchResults.module.css";
+import { useRouter } from "next/router";
+import { useState, useEffect } from "react";
+
+const Page = ({ page }) => {
+  const router = useRouter();
+  const [filteredData, setFilteredData] = useState([]);
+  const { query } = router.query;
+  const [activeFilters, setActiveFilters] = useState([]);
+  const filters = ["trends", "brands", "shoe of the day", "icons"];
+
+  useEffect(() => {
+    const searchQuery = query.toLowerCase();
+
+    const filtered = page.filter((article) => {
+      const title = article.data.title[0].text.toLowerCase();
+      return title.includes(searchQuery);
+    });
+
+    setFilteredData(filtered);
+  }, [query, page]);
+
+  const filterByLabel = (category) => {
+    let updatedFilters = [...activeFilters];
+
+    if (updatedFilters.includes(category)) {
+      updatedFilters = updatedFilters.filter((filter) => filter !== category);
+    } else {
+      updatedFilters.push(category);
+    }
+
+    setActiveFilters(updatedFilters);
+    applyFilters(updatedFilters, query);
+  };
+
+  const applyFilters = (filters, searchQuery) => {
+    let filteredByLabels = page;
+
+    if (filters.length > 0) {
+      filteredByLabels = page.filter((article) =>
+        article.data.label.some((label) =>
+          filters.includes(label.text.toLowerCase())
+        )
+      );
+    }
+
+    const filteredBySearchQuery = filteredByLabels.filter((article) => {
+      const title = article.data.title[0].text.toLowerCase();
+      return title.includes(searchQuery);
+    });
+
+    setFilteredData(filteredBySearchQuery);
+  };
+
+  return (
+    <>
+      <main>
+        <section className={styles.searchResults}>
+          <h3 className={styles.header}>
+            ({filteredData.length}) Zoekresultaten voor {query}:
+          </h3>
+
+          <div className={styles.filterButtons}>
+            <p>Categorie</p>
+
+            {filters.map((filter) => (
+              <button
+                key={filter}
+                onClick={() => filterByLabel(filter)}
+                className={
+                  activeFilters.includes(filter)
+                    ? styles.active
+                    : styles.categoryBtn
+                }
+              >
+                {filter}
+              </button>
+            ))}
+          </div>
+
+          <div className={styles.searchResultContainer}>
+            {filteredData.length === 0 ? (
+              <p className={styles.noResults}>Geen artikelen gevonden.</p>
+            ) : (
+              filteredData.map((article) => {
+                return (
+                  <article key={article.id} className={styles.article}>
+                    <picture>
+                      <PrismicNextImage field={article.data.featuredimage} />
+                      <Label title={article.data.label[0].text} />
+                    </picture>
+                    <div>
+                      <PrismicRichText field={article.data.title} />
+                    </div>
+                  </article>
+                );
+              })
+            )}
+          </div>
+        </section>
+      </main>
+    </>
+  );
+};
+
+export async function getServerSideProps({ previewData }) {
+  const client = createClient({ previewData });
+  const page = await client.getAllByType("article");
+
+  return {
+    props: {
+      page,
+    },
+  };
+}
+
+export default Page;
+```
 
 
 
