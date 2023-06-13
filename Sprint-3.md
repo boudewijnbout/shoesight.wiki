@@ -20,6 +20,8 @@ Een aantal van de opgepakte issues:
 
 In deze sprint hebben wij issues die wij niet hebben kunnen afronden meegenomen, daarnaast zijn er ook weer nieuwe issues bijgekomen waaran we in deze sprint hebben gewerkt. Om te weten wat wij precies vanuit de vorige sprint moeten meenemen hebben wij een sprint review gehouden aan het eind van de vorige sprint. 
 
-## Ontwerpen 
+## Bouwen 
+
+In deze sprint werd er een nieuw issue opgepakt namelijk de fun stuff slice. Tijdens het nakijken van de pull request zijn wij erachter gekomen dat het design dat ontworpen was voor de funstuff section niet responsive was te krijgen met de afbeelding en tekst. Dit hebben wij gecommuniceerd aan de opdrachtgever en was het nodig om voor deze issue een stap terug te en deze section opnieuw te gaan ontwerpen. 
 
 
