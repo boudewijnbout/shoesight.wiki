@@ -199,4 +199,4 @@ Het integreren van dit project was vrij gemakkelijk om op te zetten. Wij kozen e
 
 ## 🔬 Testen
 
-Het testen binnen ons project deden wij op alle issues die in een sprint werden opgepakt. Hierbij testen wij de performance, toegankelijkheid, net- en leesbaarheid van de code en de samenhang met de rest van het project.
+Het testen van kleinere taken binnen ons project deden wij aan de hand van een aantal primaire onderwerpen. Performance, toegankelijkheid, net- en leesbaarheid van de code en de samenhang met de rest van het project.
