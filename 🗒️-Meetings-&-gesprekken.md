@@ -138,3 +138,27 @@ Tijdens deze sprint zijn de volgende issues afgehandeld:
 - [Label size and padding fix - Issue 62](https://github.com/boudewijnbout/shoesight/issues/62) 
 
 <hr>
+
+## 📌 Sprint review 4
+
+> Datum: `9 juni`
+
+> Tijd: `13:00` uur
+
+> Aanwezigen: `Finn`, `Shauri`, `Boudewijn`
+
+## Verslag
+
+Tijdens deze sprint review hebben wij als team samen naar het projectboard gekeken en gekeken welke issues er waren afgerond, welke niet en welke er nog open stonden. Hierbij maakte wij voor de volgende sprint dan een indeling aan de hand van deze issues. Verder had iedereen ook de kans om feedback op het presteren van het team te geven en andere zaken te bespreken.
+
+Tijdens deze sprint zijn de volgende issues afgehandeld:
+
+- [Create styleguide (PDF) - Issue 27](https://github.com/boudewijnbout/shoesight/issues/27)
+- [Center nav items - Issue 50](https://github.com/boudewijnbout/shoesight/issues/50)
+- [Format article headers properly - Issue 72](https://github.com/boudewijnbout/shoesight/issues/72)
+- [Use SEO fields from prismic on homepage - Issue 79](https://github.com/boudewijnbout/shoesight/issues/79)
+- [Hide dropdown when selecting another - Issue 91](https://github.com/boudewijnbout/shoesight/issues/91)
+- [Fix image outlining highlightsSlice - Issue 97](https://github.com/boudewijnbout/shoesight/issues/97)
+- [Change footer shoesight to full caps - Issue 92](https://github.com/boudewijnbout/shoesight/issues/92) 
+
+<hr>
