@@ -200,4 +200,4 @@ Het integreren van dit project was vrij gemakkelijk om op te zetten. Wij kozen e
 
 ## 🔬 Testen
 
-Het testen van kleinere taken binnen ons project deden wij aan de hand van een aantal primaire onderwerpen. Performance, toegankelijkheid, net- en leesbaarheid van de code en de samenhang met de rest van het project. Er was 
+Het testen van kleinere taken binnen ons project deden wij aan de hand van een aantal primaire onderwerpen. Performance, toegankelijkheid, net- en leesbaarheid van de code en de samenhang met de rest van het project. 
