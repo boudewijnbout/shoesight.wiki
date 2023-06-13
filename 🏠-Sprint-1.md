@@ -14,7 +14,9 @@ Zie hier een aantal links die wij als voorbeeld kregen van onze opdrachtgever:
 
 #### ✍🏼 Analoge schetsen
 
+https://github.com/boudewijnbout/shoesight/blob/2a489467182ff86ace15bc6b87c8ea5d712407d2/docs/IMG_0948.jpg
 
+<img width="500" src="https://github.com/boudewijnbout/shoesight/blob/2a489467182ff86ace15bc6b87c8ea5d712407d2/docs/IMG_0948.jpg">
 
 
 
