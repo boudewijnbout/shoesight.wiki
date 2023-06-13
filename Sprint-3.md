@@ -15,3 +15,5 @@ Een aantal van de opgepakte issues:
 - [Label size and padding fix - Issue 62](https://github.com/boudewijnbout/shoesight/issues/62)
 
 <hr>
+
+# Analyseren
