@@ -27,6 +27,7 @@ In deze sprint hebben we alle onderdelen (slices) van de homepagina gemaakt en a
 Shauri heeft in deze sprint gewerkt aan de styleguide voor Shoesight. 
 
 Voor de searchbar component heeft Finn een Figma design gemaakt omdat het om een apart pagina gaat. 
+
 [SearchResults page](https://www.figma.com/file/nW7wGsUn94SK4viRvHRxOd/Shoesight-SearchResults-page?type=design&t=Yj7oAk29vIHKQFGf-0)
 
 
@@ -38,7 +39,7 @@ Deze sprint hebben we gewerkt aan een aantal bugfixes en hebben we feedback verw
 
 Hide dropdown when selecting another
 
-```
+```js
 import styles from "@/styles/components/header/Dropdown.module.css";
 
 import { useState, useEffect } from "react";
@@ -72,10 +73,9 @@ const Dropdown = ({ children, title, openDropdown, setOpenDropdown }) => {
 export default Dropdown;
 ```
 
-
-
 Searchbar component
-```
+
+```js
 import styles from "@/styles/components/header/Searchbar.module.css";
 import { useState } from "react";
 import { useRouter } from "next/router";
@@ -111,7 +111,8 @@ const SearchBar = ({ onSubmit }) => {
 export default SearchBar;
 ```
 SearchResults page
-```
+
+```js
 import { PrismicNextImage } from "@prismicio/next";
 import { createClient } from "../../../prismicio";
 import { PrismicRichText } from "@prismicio/react";
