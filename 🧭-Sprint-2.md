@@ -218,6 +218,12 @@ export default HighlightsSlice;
 
 <hr>
 
+## 📤 Integreren
+
+Om de afgemaakte issues van deze tweede sprint te integreren in de `main` branch van dit project en deze te publiceren naar onze `Vercel` applicatie maakten wij gebruik van pull-requests. Hierdoor konden wij elkaars code bekijken, controleren en feedback geven, voordat deze in de main branch werd geïntegreerd en online werd gezet. Als een pull-request eenmaal was goedgekeurd ging de rest vanzelf, omdat vercel dan automatisch een build deed vanaf de main branch op onze GitHub met de nieuwe code. 
+
+<hr>
+
 ## 🔬 Testen
 
-Het testen van kleinere taken binnen ons project deden wij aan de hand van een aantal primaire onderwerpen. Performance, toegankelijkheid, net- en leesbaarheid van de code en de samenhang met de rest van het project. Er was 
+In deze sprint is de header veel getest op gebruiksgemak, toegankelijkheid door bijvoorbeeld te navigeren met een toetsenbord en voornamelijk ook hoe de code was verbeterd ten opzichte van de oude header, omdat wij natuurlijk een refactor voor de header hadden doorgevoerd.
