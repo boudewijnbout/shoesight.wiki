@@ -1,18 +1,17 @@
 ## 🧊 Introductie
 
-> Startdatum: `5 juni`
+> Startdatum: `26 mei`
 
-> Duur: `1 week`
+> Duur: `8 dagen`
 
 Een aantal van de opgepakte issues:
 
-- [Searchbar component - Issue 10](https://github.com/boudewijnbout/shoesight/issues/10)
-- [Create styleguide (PDF) - Issue 27](https://github.com/boudewijnbout/shoesight/issues/27)
-- [Fix image outlining highlightsSlice - Issue  97](https://github.com/boudewijnbout/shoesight/issues/97)
-- [Hide dropdown when selecting another - Issue 91](https://github.com/boudewijnbout/shoesight/issues/91)
-- [Use SEO fields from prismic on homepage - Issue 79](https://github.com/boudewijnbout/shoesight/issues/79)
-- [Change "Shoesight" in "volg Shoesight" to full caps - Issue 92](https://github.com/boudewijnbout/shoesight/issues/92)
-- [Format article headers properly - Issue 72](https://github.com/boudewijnbout/shoesight/issues/72)
-- [Center nav items - Issue 50](https://github.com/boudewijnbout/shoesight/issues/50)
+- [Create funstuff slice - Issue 22](https://github.com/boudewijnbout/shoesight/issues/22)
+- [Change labels to new name - Issue 47](https://github.com/boudewijnbout/shoesight/issues/47)
+- [Mobile nav overflow - Issue  48](https://github.com/boudewijnbout/shoesight/issues/48)
+- [Improve nieuw section - Issue 51](https://github.com/boudewijnbout/shoesight/issues/51)
+- [Increase logo font size - Issue 53](https://github.com/boudewijnbout/shoesight/issues/53)
+- [Implement ISR with SSG - Issue 54](https://github.com/boudewijnbout/shoesight/issues/54)
+- [Label size and padding fix - Issue 62](https://github.com/boudewijnbout/shoesight/issues/62)
 
 <hr>
