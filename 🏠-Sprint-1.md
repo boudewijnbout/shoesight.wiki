@@ -200,4 +200,4 @@ Het integreren van dit project was vrij gemakkelijk om op te zetten. Wij kozen e
 
 ## 🔬 Testen
 
-Het testen van kleinere taken binnen ons project deden wij aan de hand van een aantal primaire onderwerpen. Performance, toegankelijkheid, net- en leesbaarheid van de code en de samenhang met de rest van het project. 
+Het testen van onze applicatie gebeurde in deze sprint van het project nog niet op een volledige pagina, omdat deze er simpelweg gewoon nog niet was. In plaats daarvan maakte wij veel gebruik van lokaal testen. Dit ging als volgt: als iemand van het team een pull-request had gemaakt dan werd zijn code lokaal getest op netheid, performance, toegankelijkheid en responsiveness. Op deze wijze konden wij ieder individueel component en/of slice grondig testen voordat deze op de main branch werd samengevoegd.
