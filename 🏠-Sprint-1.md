@@ -1,3 +1,18 @@
+## 🧊 Introductie
+
+> Startdatum: `11 mei`
+
+> Duur: `1 week`
+
+Opgepakte issues:
+
+- [Load article data - Issue 28](https://github.com/boudewijnbout/shoesight/issues/28)
+- [Create nieuw article component - Issue 18](https://github.com/boudewijnbout/shoesight/issues/18)
+- [Create label component - Issue 26](https://github.com/boudewijnbout/shoesight/issues/26)
+- [Make nieuwSlice more like design - Issue 34](https://github.com/boudewijnbout/shoesight/issues/34) 
+
+<hr>
+
 ## 🔎 Analyseren
 
 Wij begonnen als team aan deze eerste sprint door verschillende homepagina's te bezoeken en hier ideeen en inspiratie uit te halen, omdat de homepagina de eerste pagina die is wij voor deze applicatie gingen maken. Het hielp dat wij vanuit onze opdrachtgever al een overzicht hadden gehad van alle pagina's die bij de applicatie horen en een aantal links van voorbeeld websites die de opdrachtgever mooi vond. Wij hebben als team goed naar deze voorbeeld websites gekeken, zodat wij een goed beeld van onze applicatie hadden tegen de tijd dat wij overgingen in de ontwerpfase.
@@ -184,3 +199,4 @@ Het integreren van dit project was vrij gemakkelijk om op te zetten. Wij kozen e
 
 ## 🔬 Testen
 
+Het testen binnen ons project deden wij op alle issues die in een sprint werden opgepakt. Hierbij testen wij de performance, toegankelijkheid, net- en leesbaarheid van de code en de samenhang met de rest van het project.
