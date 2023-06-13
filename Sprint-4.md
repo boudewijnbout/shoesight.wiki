@@ -73,8 +73,8 @@ export default Dropdown;
 ```
 
 
-SearchResults page
 
+Searchbar component
 ```
 import styles from "@/styles/components/header/Searchbar.module.css";
 import { useState } from "react";
@@ -110,7 +110,7 @@ const SearchBar = ({ onSubmit }) => {
 
 export default SearchBar;
 ```
-
+SearchResults page
 ```
 import { PrismicNextImage } from "@prismicio/next";
 import { createClient } from "../../../prismicio";
