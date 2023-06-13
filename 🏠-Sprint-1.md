@@ -17,7 +17,8 @@ Zie hier een aantal links die wij als voorbeeld kregen van onze opdrachtgever:
 **Boudewijn**: 
 
 <img width="400" src="https://github.com/boudewijnbout/shoesight/blob/2a489467182ff86ace15bc6b87c8ea5d712407d2/docs/IMG_0948.jpg">
-<img width="400" src="https://github.com/boudewijnbout/shoesight/blob/2a489467182ff86ace15bc6b87c8ea5d712407d2/docs/IMG_0949.jpg">
+
+<img width="400" src="https://github.com/boudewijnbout/shoesight/blob/4c3afa93133c0659a56ae57a9de81b86a9994f95/docs/IMG_0949.jpg">
 
 ### Figma schetsen Shauri 
 https://www.figma.com/file/JnO0C50xkAjyBEdKHXpUAd/Shoesight?type=design&node-id=0-1&t=FIkB1r5q879SIwli-0
