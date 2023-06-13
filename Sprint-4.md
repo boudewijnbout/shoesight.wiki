@@ -1,5 +1,3 @@
-## 🧊 Introductie
-
 > Startdatum: `5 juni`
 
 > Duur: `1 week`
