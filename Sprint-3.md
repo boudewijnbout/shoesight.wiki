@@ -71,3 +71,9 @@ export default FunstuffSlice;
 ## Ontwerpen
 
 Zoals eerder aangegeven was er een re design nodig voor deze section. Wij hebben een aantal figma schetsen gemaakt om dit aan de opdrachtgever te laten zien. Uiteindelijk zijn we samen met de opdrachtgever na het bekijken van een aantal websites tot een ontwerp gekomen voor een nieuwe design van de funstuff section.
+
+## Integreren 
+
+## Testen 
+
+
