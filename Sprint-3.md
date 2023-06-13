@@ -26,7 +26,7 @@ In deze sprint werd er een nieuw issue opgepakt namelijk de fun stuff slice. Tij
 
 Voorbeeld van de funstuff slice code: 
 
-```
+```js
 import { PrismicRichText } from "@prismicio/react";
 import { PrismicNextImage } from "@prismicio/next";
 import styles from "../../styles/slices/funstuffSlice.module.css";
@@ -66,4 +66,6 @@ const FunstuffSlice = ({ slice }) => {
 
 export default FunstuffSlice;
 ```
+## Ontwerpen
 
+Zoals eerder aangegeven
