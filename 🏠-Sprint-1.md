@@ -12,11 +12,11 @@ Zie hier een aantal links die wij als voorbeeld kregen van onze opdrachtgever:
 
 ## ✏️ Ontwerpen
 
-#### ✍🏼 Analoge schetsen
+### ✍🏼 Analoge schetsen
 
-https://github.com/boudewijnbout/shoesight/blob/2a489467182ff86ace15bc6b87c8ea5d712407d2/docs/IMG_0948.jpg
+**Boudewijn**: 
 
-<img width="500" src="https://github.com/boudewijnbout/shoesight/blob/2a489467182ff86ace15bc6b87c8ea5d712407d2/docs/IMG_0948.jpg">
+<img width="400" src="https://github.com/boudewijnbout/shoesight/blob/2a489467182ff86ace15bc6b87c8ea5d712407d2/docs/IMG_0948.jpg">
 
 
 
