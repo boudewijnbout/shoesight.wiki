@@ -28,6 +28,9 @@ Deze a11y checker geeft aan dat het contrast van de h3 in de footer niet aan de 
 ## Tabben 
 
 Ook hebben wij een simpele check gedaan op de website door simpel te gaan tabben en hierover een screenreader te laten gaan.
+https://www.loom.com/share/99ee5f201b734118a05bcf9b755de173?sid=459c5c12-5e91-41bc-8bcf-a5a97d277d6c
+
+Onze bevindingen hieruit zijn dat het tabben in combinatie met de screenreader prima gaat. De reden waarom sommige sections worden overgeslagen is omdat er nog geen anchor tag omheen zit.
 
 
 
