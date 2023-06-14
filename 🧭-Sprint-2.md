@@ -22,6 +22,8 @@ Lees hier een korte samenvatting van de sprint review: [Sprint review 1](https:/
 
 <hr>
 
+
+
 ## 🔧 Bouwen
 
 In de bouwfase van deze tweede sprint zaten niet veel verschillen ten opzichte van de eerste bouwfase in Sprint 1. Wij moesten namelijk een aantal globale componenten maken, zoals de header en searchbar en ook weer een slice voor de highlights sectie op de homepagina. De header bleek wel een flinke klus te zijn, omdat verschillende componenten allemaal met elkaar moesten samenwerken om zowel de header goed te maken op mobiele apparaten en op normale laptops en desktops, daarnaast maakte de header ook gebruik van een aantal dropdowns die ook allemaal logica nodig hadden om te werken.
