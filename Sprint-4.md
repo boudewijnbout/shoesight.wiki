@@ -14,6 +14,7 @@ Een aantal van de opgepakte issues:
 - [Change "Shoesight" in "volg Shoesight" to full caps - Issue 92](https://github.com/boudewijnbout/shoesight/issues/92)
 - [Format article headers properly - Issue 72](https://github.com/boudewijnbout/shoesight/issues/72)
 - [Center nav items - Issue 50](https://github.com/boudewijnbout/shoesight/issues/50)
+- [Create detailpage for nieuw article - Issue 58](https://github.com/boudewijnbout/shoesight/issues/58)
 
 <hr>
  
