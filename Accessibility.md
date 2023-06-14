@@ -25,5 +25,13 @@ Deze a11y checker geeft aan dat het contrast van de h3 in de footer niet aan de 
 
 ## Contrast check 
 
+## Tabben 
+
+Ook hebben wij een simpele check gedaan op de website door simpel te gaan tabben en hierover een screenreader te laten gaan.
+
+
+￼
+￼
+
 
 
