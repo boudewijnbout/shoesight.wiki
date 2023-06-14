@@ -26,6 +26,8 @@ In deze sprint hebben we alle onderdelen (slices) van de homepagina gemaakt en a
 
 Shauri heeft in deze sprint gewerkt aan de styleguide voor Shoesight. 
 
+[Styleguide](https://www.figma.com/file/eka6lC382TMU75t9RymbQI/Untitled?type=design&node-id=0-1&t=lppkNn6X8NDZaVQ5-0)
+
 Voor de searchbar component heeft Finn een Figma design gemaakt omdat het om een apart pagina gaat. 
 
 [SearchResults page](https://www.figma.com/file/nW7wGsUn94SK4viRvHRxOd/Shoesight-SearchResults-page?type=design&t=Yj7oAk29vIHKQFGf-0)
