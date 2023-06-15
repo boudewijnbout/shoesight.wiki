@@ -19,28 +19,163 @@ Een aantal van de opgepakte issues:
 <hr>
  
 ## 🔎 Analyseren
-In deze sprint hebben we alle onderdelen (slices) van de homepagina gemaakt en afgerond. Deze sprint hebben we voornamelijk besteed aan bugfixes, verbetering van de header, searchbar werkend krijgen en is er een styleguide gemaakt.
+
+In deze sprint hebben we alle onderdelen (slices) van de homepagina afgerond. Ook hebben wij tijdens deze sprint een detailpage voor de artikelen van de `nieuwSlice` ontworpen en gebouwd. Ook hebben wij deze sprint een pagina ontworpen en gebouwd waar de gezochte resultaten op werden getoond vanuit de zoekbalk in de header, een styleguide gemaakt tot slot hebben wij in deze sprint een aantal kleine issues opgepakt en verbeteringen doorgevoerd die de applicatie nog net iets beter maakten.
 
 <hr>
 
 ## ✏️ Ontwerpen
 
-Shauri heeft in deze sprint gewerkt aan de styleguide voor Shoesight. 
+### ✍🏼 Analoge schetsen
 
-[Styleguide](https://www.figma.com/file/eka6lC382TMU75t9RymbQI/Untitled?type=design&node-id=0-1&t=lppkNn6X8NDZaVQ5-0)
+**Detailpagina (Boudewijn)**
 
-Voor de searchbar component heeft Finn een Figma design gemaakt omdat het om een apart pagina gaat. 
+![IMG_0958](https://github.com/boudewijnbout/shoesight/assets/45170095/22573f78-18b1-43e8-a826-737823b421c9)
+![IMG_0959](https://github.com/boudewijnbout/shoesight/assets/45170095/0b9cf8e6-c5ad-4bb3-8f11-9f5850841efb)
+![IMG_0960](https://github.com/boudewijnbout/shoesight/assets/45170095/47cdafdf-3d11-4d88-b850-523c43a5791d)
 
-[SearchResults page](https://www.figma.com/file/nW7wGsUn94SK4viRvHRxOd/Shoesight-SearchResults-page?type=design&t=Yj7oAk29vIHKQFGf-0)
+**Styleguide (Shauri)**
 
+**Search results pagina (Finn)**
 
 <hr>
 
 ## 🔧 Bouwen
 
-Deze sprint hebben we gewerkt aan een aantal bugfixes en hebben we feedback verwerkt van de opdrachtgever. Zo is ervoor gezorgd dat er maar één dropdown tegelijkertijd uitgeklapt kan zijn op. Ook hebben we ervoor gezorgd dat de searchbar werkt. Je kunt nu zoeken naar titels van artikelen en ook filteren op categorie. Zie hieronder een paar code snippets:
+**Detailpagina**
 
-Hide dropdown when selecting another
+Het bouwen van de detailpagina tijdens deze sprint was een groot en belangrijk onderdeel voor de shoesight applicatie en was gelukkig relatief makkelijk om te realiseren. Het meest complex was het ophalen van de data aan de hand van de `uid`. Hierdoor kon je op de homepagina op een artikel klikken en werd je naar de detailpagina doorgestuurd waarop je de data te zien kreeg van het artikel dat je had geselecteerd. Toen de logica voor de data er eenmaal was was het puur een kwestie van stijlen en was de detailpagina zo af.
+
+Zie hieronder de code voor de detailpagina:
+
+```js
+import { PrismicNextImage } from "@prismicio/next";
+import { createClient } from "../../../prismicio";
+import { PrismicRichText } from "@prismicio/react";
+import Link from "next/link";
+
+// Components
+import Label from "@/components/Label";
+
+// Styles
+import styles from "../../styles/pages/nieuwDetail.module.css";
+import Head from "next/head";
+
+const Page = ({ page }) => {
+    const article = page.data;
+    const publishDate = page.data.publishdate;
+    const date = new Date(publishDate);
+
+    const publishDateOptions = {
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+    };
+
+    // Format publish date to NL format
+    const formattedPublishDate = date.toLocaleString('nl-NL', publishDateOptions);
+
+    return (
+        <>
+            <Head>
+                <title>{article.title[0].text}</title>
+                <meta name="description" content={article.shortdescription[0].text} />
+            </Head>
+
+            <main>
+
+                {/* Nieuw detail article */}
+                <section className={styles.nieuwDetail}>
+                    <article className={styles.nieuwDetailArticle}>
+                        <h3>{article.title[0].text}</h3>
+
+                        <div className={styles.publishInformation}>
+                            publisher
+                            <p>{formattedPublishDate}</p>
+                        </div>
+
+                        <picture>
+                            <PrismicNextImage priority field={article.featuredimage} />
+                            <Label title={article.label[0].text} />
+                        </picture>
+
+                        <div className={styles.nieuwDetailBody}>
+                            <p className={styles.introduction}>{article.introduction[0].text}</p>
+                            <PrismicRichText field={article.body} />
+                        </div>
+                    </article>
+
+                    <hr />
+
+                    {/* Related articles */}
+                    <div className={styles.relatedArticles}>
+                        <h4>gerelateerde artikelen</h4>
+
+                        <div>
+                            {article.relatedarticles.map((relatedArticle) => {
+                                return (
+                                    <>
+                                        <Link href={`/nieuw/${relatedArticle.articlelink.data.uid}`}>
+                                            <article>
+                                                <picture>
+                                                    <PrismicNextImage field={relatedArticle.articlelink.data.featuredimage} />
+                                                    <Label title={relatedArticle.articlelink.data.label[0].text} />
+                                                </picture>
+
+                                                <h5>{relatedArticle.articlelink.data.title[0].text}</h5>
+                                                <PrismicRichText field={relatedArticle.articlelink.data.shortdescription} />
+                                            </article>
+                                        </Link>
+                                    </>
+                                )
+                            })}
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </>
+    )
+}
+
+export async function getStaticProps({ params }) {
+    const { uid } = params;
+    const client = createClient();
+    const page = await client.getByUID("article", uid, {
+        fetchLinks: [
+            "article.title, article.featuredimage, article.label, article.shortdescription, article.uid"
+        ]
+    });
+
+    return {
+        props: {
+            page,
+        },
+
+        revalidate: 60,
+    }
+}
+
+export async function getStaticPaths() {
+    const client = createClient();
+
+    const res = await client.getByType("article");
+
+    const articleUids = res.results.map((result) => result.uid);
+
+    const paths = articleUids.map((uid) => ({ params: { uid } }));
+
+    return {
+        paths,
+        fallback: false,
+    }
+}
+
+export default Page;
+```
+
+**Hide dropdown when selecting another**
+
+Op verzoek van onze opdrachtgever hebben wij de dropdowns van de header aangepast, zodat deze niet meer allemaal tegelijk geopend konden worden. Na onderstaande wijziging is het nu alleen maar mogelijk om één dropdown tegelijk te openen en niet meer allemaal.
 
 ```js
 import styles from "@/styles/components/header/Dropdown.module.css";
@@ -76,7 +211,9 @@ const Dropdown = ({ children, title, openDropdown, setOpenDropdown }) => {
 export default Dropdown;
 ```
 
-Searchbar component
+**Searchbar**
+
+
 
 ```js
 import styles from "@/styles/components/header/Searchbar.module.css";
@@ -114,6 +251,10 @@ const SearchBar = ({ onSubmit }) => {
 export default SearchBar;
 ```
 SearchResults page
+
+Een ander grote toevoeging aan ons project was de mogelijkheid om te zoeken naar een specifiek artikel via de zoekbalk. De zoekbalk kijkt naar de waarde die is ingevuld en vergelijkt deze met alle artikelen van de applicatie waarin de ingevulde zoekterm overeenkomt met de titel van een artikel. Deze taak is door Finn individueel opgepakt en hij heeft hem ook voor het grootste gedeelte zelf afgerond.
+
+Zie hieronder de code die het zoeken naar artikelen mogelijk maakt:
 
 ```js
 import { PrismicNextImage } from "@prismicio/next";
@@ -239,16 +380,14 @@ export async function getServerSideProps({ previewData }) {
 export default Page;
 ```
 
-
-
-
-
 <hr>
 
 ## 📤 Integreren
-We hebben gebruik gemaakt van `Vercel` om het project te integreren.
+
+Wij hebben in deze sprint niet alle functionaliteiten kunnen integreren, zo is het zoeken naar artikelen nog niet daadwerkelijk gepubliceerd, maar deze staat wel klaar. Voor de rest zijn de issues die bovenaan deze sprint stonden wel allemaal doorgevoerd en deze staan gepubliceerd op Vercel. Net als in voorgaande sprints deed Vercel alles automatisch en hadden wij hier geen omkijken naar.
 
 <hr>
 
 ## 🔬 Testen
-We hebben tijdens dit project gewerkt door middel van pull requests. Er wordt een pull request gedaan en een van ons test of het component of het stukje code klopt volgens de code conventies die zijn opgesteld, performance, toegankelijkheid en responsiveness. Zodra er goedkeuring wordt gegeven wordt dat component of stukje code toegevoegd aan de main branch.
+
+We hebben tijdens dit project gewerkt door middel van pull requests. Er wordt een pull request gedaan en een van ons test of het component of het stukje code klopt volgens de code conventies die zijn opgesteld, performance, toegankelijkheid en responsiveness. Zodra er goedkeuring wordt gegeven wordt dat component of stukje code toegevoegd aan de main branch. Omdat wij deze sprint nogal wat verbeteringen, bug fixes en zelfs een nieuwe pagina hadden gepubliceerd hebben wij op onze live URL goed gecontroleerd of alle functionaliteiten nog steeds (goed) werkten en of er geen andere problemen waren onstaan.
