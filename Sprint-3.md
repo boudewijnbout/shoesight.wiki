@@ -33,9 +33,7 @@ Tijdens de meeting met onze opdrachtgever op 29 mei hebben wij aangegeven dat de
 
 ## 🔧 Bouwen 
 
-In deze sprint werd er een nieuw issue opgepakt namelijk de fun stuff slice. Tijdens het nakijken van de pull request zijn wij erachter gekomen dat het design dat ontworpen was voor de funstuff section niet responsive was te krijgen met de afbeelding en tekst. Dit hebben wij gecommuniceerd aan de opdrachtgever en was het nodig om voor deze issue een stap terug te en deze section opnieuw te gaan ontwerpen. 
-
-Daarnaast hebben wij in deze sprint ISR toegepast in SSG. Dit is een implementatie dat ervoor zorgt dat niet onze gehele website opnieuw gebuild word bij het aanpassen van een section. Alleen wat aangepast is word veranderd. Dit zorgt ervoor dat onze performance van de website veel sneller word dan als we dit niet hadden toegepast.
+**Incremental static regeneration**
 
 Voorbeeld van de funstuff slice code: 
 
