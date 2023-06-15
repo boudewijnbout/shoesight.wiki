@@ -47,6 +47,7 @@ Zie hier een aantal links die wij als voorbeeld kregen van onze opdrachtgever:
 
 
 **Shauri**:
+
 <img width="400" alt="Schermafbeelding 2023-06-15 om 13 17 46" src="https://github.com/boudewijnbout/shoesight/assets/90189750/1834a436-16cd-4972-bee3-80dee5aa36b0">
 
 <img width="400" alt="Schermafbeelding 2023-06-15 om 13 18 11" src="https://github.com/boudewijnbout/shoesight/assets/90189750/62a01b3f-3488-4f9e-885e-2ad8dd13b350">
