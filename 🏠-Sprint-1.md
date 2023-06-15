@@ -16,7 +16,7 @@ Een aantal van de opgepakte issues:
 
 ## 🔎 Analyseren
 
-Wij begonnen als team aan deze eerste sprint door verschillende homepagina's te bezoeken en hier ideeen en inspiratie uit te halen, omdat de homepagina de eerste pagina die is wij voor deze applicatie gingen maken. Het hielp dat wij vanuit onze opdrachtgever al een overzicht hadden gehad van alle pagina's die bij de applicatie horen en een aantal links van voorbeeld websites die de opdrachtgever mooi vond. Wij hebben als team goed naar deze voorbeeld websites gekeken, zodat wij een goed beeld van onze applicatie hadden tegen de tijd dat wij overgingen in de ontwerpfase.
+Wij begonnen als team aan deze eerste sprint door verschillende homepagina's te bezoeken en hier ideeen en inspiratie uit te halen, omdat de homepagina de eerste pagina die was wij voor deze applicatie gingen maken. Het hielp dat wij vanuit onze opdrachtgever al een overzicht hadden gehad van alle pagina's die bij de applicatie horen en een aantal links van voorbeeld websites die de opdrachtgever mooi vond. Wij hebben als team goed naar deze voorbeeld websites gekeken, zodat wij een goed beeld van onze applicatie hadden tegen de tijd dat wij overgingen in de ontwerpfase.
 
 Zie hier een aantal links die wij als voorbeeld kregen van onze opdrachtgever:
 
@@ -50,10 +50,6 @@ Zie hier een aantal links die wij als voorbeeld kregen van onze opdrachtgever:
 
 <img width="400" alt="Schermafbeelding 2023-06-15 om 13 18 11" src="https://github.com/boudewijnbout/shoesight/assets/90189750/62a01b3f-3488-4f9e-885e-2ad8dd13b350">
 <img width="400" alt="Schermafbeelding 2023-06-15 om 13 17 46" src="https://github.com/boudewijnbout/shoesight/assets/90189750/1834a436-16cd-4972-bee3-80dee5aa36b0">
-
-
-
-
 
 ### 💻 Figma prototypes
 
