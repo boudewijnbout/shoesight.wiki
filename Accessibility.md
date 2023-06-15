@@ -25,11 +25,11 @@ Deze a11y checker geeft aan dat het contrast van de h3 in de footer niet aan de 
 
 ## Contrast check 
 
-<img width="400" alt="Schermafbeelding 2023-06-15 om 14 00 11" src="https://github.com/boudewijnbout/shoesight/assets/90189750/0afc3991-c987-4e74-811b-5ae69994bba1">
+<img width="350" alt="Schermafbeelding 2023-06-15 om 14 00 11" src="https://github.com/boudewijnbout/shoesight/assets/90189750/0afc3991-c987-4e74-811b-5ae69994bba1">
 
-<img width="400" alt="Schermafbeelding 2023-06-15 om 14 00 20" src="https://github.com/boudewijnbout/shoesight/assets/90189750/98addae9-06bf-4e96-b703-83e7afde389a">
+<img width="350" alt="Schermafbeelding 2023-06-15 om 14 00 20" src="https://github.com/boudewijnbout/shoesight/assets/90189750/98addae9-06bf-4e96-b703-83e7afde389a">
 
-<img width="400" alt="Schermafbeelding 2023-06-15 om 14 00 33" src="https://github.com/boudewijnbout/shoesight/assets/90189750/8a8b2c3d-0a01-4e23-9a31-cc77bbcb1b6e">
+<img width="350" alt="Schermafbeelding 2023-06-15 om 14 00 33" src="https://github.com/boudewijnbout/shoesight/assets/90189750/8a8b2c3d-0a01-4e23-9a31-cc77bbcb1b6e">
 
 
 ## Tabben 
