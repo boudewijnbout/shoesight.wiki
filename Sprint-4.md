@@ -37,6 +37,7 @@ In deze sprint hebben we alle onderdelen (slices) van de homepagina afgerond. Oo
 **Detailpagina (Finn)**
 
 ![20230526_130759](https://github.com/boudewijnbout/shoesight/assets/26089533/e42f48b0-a945-4346-a974-4d406ed35980)
+<img height="500px" src="https://github.com/boudewijnbout/shoesight/assets/26089533/e42f48b0-a945-4346-a974-4d406ed35980"/>
 
 
 **Styleguide (Shauri)**
