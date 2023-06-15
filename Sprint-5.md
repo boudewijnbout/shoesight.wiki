@@ -113,8 +113,6 @@ Ik zag mijn moeder in eerste instantie wel een beetje zoeken, maar toen zij eenm
 
 <img width="800" alt="image" src="https://github.com/boudewijnbout/shoesight/assets/45170095/bc132e4d-6899-4f19-abca-9e6fc3f3a153">
 
-<img width="800" alt="Scherm­afbeelding 2023-01-26 om 21 58 31" src="https://user-images.githubusercontent.com/45170095/214949183-f1cf3f24-130f-4f2c-adc7-9a966eecbd31.png">
-
 <hr>
 
 **Homepagina toegankelijkheid**
