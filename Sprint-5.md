@@ -105,16 +105,22 @@ Ik zag mijn moeder in eerste instantie wel een beetje zoeken, maar toen zij eenm
 
 ## 🗼 Lighthouse
 
+**Homepagina performance**
+
+<img width="800" alt="image" src="https://github.com/boudewijnbout/shoesight/assets/45170095/297b7ee2-43ac-498f-94cf-b69a35656896">
+
+**Detailpagina performance**
+
+<img width="800" alt="image" src="https://github.com/boudewijnbout/shoesight/assets/45170095/bc132e4d-6899-4f19-abca-9e6fc3f3a153">
+
 <img width="800" alt="Scherm­afbeelding 2023-01-26 om 21 58 31" src="https://user-images.githubusercontent.com/45170095/214949183-f1cf3f24-130f-4f2c-adc7-9a966eecbd31.png">
-
-**Resultaat performance**
-
-In ligthouse is er nog verbetering zichtbaar op het gebied van performance, maar dit komt vooral omdat vanuit de `Discord API` verschillende grote verzoeken gedaan moeten worden die allemaal op de overzichtspagina getoond moeten worden. Dit zorgt ervoor dat de `Largest Contentful Paint (LCP)` ietwat langzaam is.
 
 <hr>
 
-<img width="800" alt="Scherm­afbeelding 2023-01-26 om 22 02 44" src="https://user-images.githubusercontent.com/45170095/214949883-23f9ef26-ced5-4bcc-8f95-4672e16088e9.png">
+**Homepagina toegankelijkheid**
 
-**Resultaat toegankelijkheid**
+<img width="800" alt="image" src="https://github.com/boudewijnbout/shoesight/assets/45170095/bde28761-831e-4f17-ab2f-e97902909c7f">
 
-De toegankelijkheid van mijn applicatie had echt een stuk beter gekund. De lage score komt voor het grootste gedeelte, omdat de door mij gekozen blauwe kleur niet genoeg contrast bied op wit. Verder mist er ook een `label` element bij de zelfgemaakte `rangeslider` in het filter component. Dit zijn gelukkig wel zaken die snel opgelost kunnen worden, maar hier had ik helaas geen tijd meer voor.
+**Detailpagina toegankelijkheid**
+
+<img width="800" alt="image" src="https://github.com/boudewijnbout/shoesight/assets/45170095/15fc85e5-ce4d-45a1-9258-f5f5402ab805">
