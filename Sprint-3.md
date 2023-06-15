@@ -20,6 +20,8 @@ Een aantal van de opgepakte issues:
 
 In deze sprint hebben wij issues die wij niet hebben kunnen afronden meegenomen, daarnaast zijn er ook weer nieuwe issues bijgekomen waaran we in deze sprint hebben gewerkt. Om te weten wat wij precies vanuit de vorige sprint moeten meenemen hebben wij een sprint review gehouden aan het eind van de vorige sprint. 
 
+Een korte samenvatting van deze sprintreview is hier te lezen: [Sprintreview 2](https://github.com/boudewijnbout/shoesight/wiki/%F0%9F%97%92%EF%B8%8F-Meetings-&-gesprekken#-sprint-review-2)
+
 <hr>
 
 ## 🔧 Bouwen 
