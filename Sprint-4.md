@@ -34,9 +34,16 @@ In deze sprint hebben we alle onderdelen (slices) van de homepagina afgerond. Oo
 ![IMG_0959](https://github.com/boudewijnbout/shoesight/assets/45170095/0b9cf8e6-c5ad-4bb3-8f11-9f5850841efb)
 ![IMG_0960](https://github.com/boudewijnbout/shoesight/assets/45170095/47cdafdf-3d11-4d88-b850-523c43a5791d)
 
+**Detailpagina (Finn)**
+
+![20230526_130759](https://github.com/boudewijnbout/shoesight/assets/26089533/e42f48b0-a945-4346-a974-4d406ed35980)
+
+
 **Styleguide (Shauri)**
 
 **Search results pagina (Finn)**
+
+[Prototype](https://www.figma.com/file/nW7wGsUn94SK4viRvHRxOd/Shoesight-SearchResults-page?type=design&node-id=0-1&t=2BxFuomyGztmikYn-0)
 
 ## 💻 Figma prototypes
 
@@ -51,7 +58,11 @@ In deze sprint hebben we alle onderdelen (slices) van de homepagina afgerond. Oo
 **Shauri**
 
 - [Prototype 1](https://www.figma.com/proto/1GyzsnhC7Qi6a8lG1acGMG/Shoesight-platform?type=design&node-id=1062-2&scaling=scale-down-width&page-id=1042%3A2)
-- [Prototype 2](https://www.figma.com/proto/1GyzsnhC7Qi6a8lG1acGMG/Shoesight-platform?type=design&node-id=1062-96&scaling=scale-down-width&page-id=1042%3A2)  
+- [Prototype 2](https://www.figma.com/proto/1GyzsnhC7Qi6a8lG1acGMG/Shoesight-platform?type=design&node-id=1062-96&scaling=scale-down-width&page-id=1042%3A2) 
+
+**Finn** 
+
+- [Prototype](https://www.figma.com/file/2dzvEtYi1finm96aFHlbPs/Shoesight-detailpage?type=design&node-id=0-1&t=2BxFuomyGztmikYn-0)
 
 <hr>
 
