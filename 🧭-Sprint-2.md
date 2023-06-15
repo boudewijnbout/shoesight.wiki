@@ -16,19 +16,11 @@ Een aantal van de opgepakte issues:
 
 ## 🔎 Analyseren
 
-In deze tweede sprint zijn wij voornamelijk bezig geweest met het verder uitwerken van de homepagina. Hier waren wij namelijk in de eerste sprint al mee begonnen, maar hadden wij nog niet volledig af kunnen ronden in de week waarvoor Sprint 1 stond ingepland. 
+In deze tweede sprint zijn wij voornamelijk bezig geweest met het verder uitwerken van de homepagina. Hier waren wij namelijk in de eerste sprint al mee begonnen, maar hadden wij nog niet volledig af kunnen ronden in de week waarvoor Sprint 1 stond ingepland. Zo moest bijvoorbeeld de header nog beter gemaakt worden en moest de highlightsSlice nog gebouwd worden.
 
 Lees hier een korte samenvatting van de sprint review: [Sprint review 1](https://github.com/boudewijnbout/shoesight/wiki/%F0%9F%97%92%EF%B8%8F-Meetings-&-gesprekken#-sprint-review-1)
 
-### Data model uitschetsen
-
-In deze week hebben wij goedkeuring gekregen om de homepagina te gaan bouwen. Maar voordat wij überhaupt hiermee konden beginnen moesten wij een duidelijk beeld krijgen van hoe wij onze prismic gingen inrichten. Dit was een moeilijke vraag omdat wij met slices wilden gaan werken en wij hiermee niet eerder mee gewerkt hebben. Wij wilden dit op een logische en duidelijke manier uitwerken. Daarom hebben wij dit uitgeschreven op een bord.
-
-<img width="704" alt="Schermafbeelding 2023-06-14 om 23 44 33" src="https://github.com/boudewijnbout/shoesight/assets/90189750/ef62d235-fd3f-40d5-8199-1ba188405e20">
-
 <hr>
-
-
 
 ## 🔧 Bouwen
 
@@ -174,6 +166,7 @@ const NavMenuMobile = ({ open }) => {
 
 export default NavMenuMobile;
 ```
+
 Highlights slice:
 
 ```js
