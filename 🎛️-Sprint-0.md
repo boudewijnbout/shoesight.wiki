@@ -29,9 +29,8 @@ Wij hebben als techstack voor dit project gekozen om `NextJS` en `Prismic.io` te
 
 **Eindgebruiker**
 
-Onze keuze om sveltekit over te slaan en Next.js te gebruiken is omdat Next.js ons mogelijkheden aanbied die ervoor zorgen dat de website veel sneller werkt dan als wij voor Sveltekit hadden gekozen. Ten eerste word er in de website veel afbeeldingen gebruikt. Next heeft NextImages die ervoor zorgen dat afbeeldingen optimized worden. Verder gebruiken wij ISR wat ervoor zorgt dat alleen wat aangepast word opnieuw gebuild word. 
-
+Wij hebben er voor gekozen om SvelteKit links te laten liggen en voor dit project NextJS te gebruiken. Onze voornaamste redenen hiervoor waren: ISR (Incremental Static Regeneration), de asset handling van NextJS, de mogelijkheid om met de prismic.io slicemachine te werken en tot slot het brede scala aan documentatie waardoor wij moeilijkheden binnen dit project makkelijker konden tackelen. 
 
 **Opdrachtgever**
 
-Om rekening houden met de opdrachtgever hebben wij ook bewust voor Next gekozen. Dit omdat wij Next in combinatie met prismic gaan gebruiken. Onze keuze naar Prismic had een paar reden. Ten eerste is het een gebruiksvriendelijke cms met een heldere interface, iemand zonder technische ervaring zou makkelijk het cms kunnen gebruiken. Verder wouden wij de slicemachine gaan gebruiken zodat de opdrachtgever controle heeft over de aanpasbaarheid van de website. Elke slice kan veranderd worden van plaats in de website. De slicemachine kan alleen met Next en een paar andere frameworks gebruikt worden, helaas viel sveltekit en astro niet hieronder. 
+Om rekening houden met de opdrachtgever hebben wij ook bewust voor NextJS gekozen. Dit omdat wij Next in combinatie met prismic.io gaan gebruiken. Onze keuze voor prismic.io had een paar redenen. Ten eerste is het een gebruiksvriendelijk cms met een heldere interface, hierdoor kan iemand zonder technische kennis makkelijk het cms kunnen gebruiken. Verder wouden wij de slicemachine gaan gebruiken zodat de opdrachtgever controle heeft over de indeling en content van de website. 
