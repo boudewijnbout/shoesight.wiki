@@ -44,8 +44,6 @@ Zie hier een aantal links die wij als voorbeeld kregen van onze opdrachtgever:
 
 <img height="400" alt="Schets 3" src="https://github.com/boudewijnbout/shoesight/assets/26089533/ae359b39-7fc7-48a4-9cc3-d2b9c56bb7ff">
 
-
-
 **Shauri**:
 
 <img width="400" alt="Schermafbeelding 2023-06-15 om 13 18 11" src="https://github.com/boudewijnbout/shoesight/assets/90189750/62a01b3f-3488-4f9e-885e-2ad8dd13b350">
@@ -70,6 +68,10 @@ Zie hier een aantal links die wij als voorbeeld kregen van onze opdrachtgever:
 - [Prototype 1](https://www.figma.com/file/JnO0C50xkAjyBEdKHXpUAd/Shoesight?type=design&node-id=0-1&t=FIkB1r5q879SIwli-0) 
 - [Prototype 2](https://www.figma.com/file/h1uO6uR5KTC5DCAN1CXEmq/Untitled?type=design&t=FIkB1r5q879SIwli-0)
 - [Prototype 3](https://www.figma.com/file/q7cL4ufAmwBv653EyGiSBa/Shoesight-detailpage?type=design&t=FIkB1r5q879SIwli-0) 
+
+### Datamodel
+
+![WhatsApp Image 2023-05-31 at 14 29 50](https://github.com/boudewijnbout/shoesight/assets/45170095/5195c01f-0e49-4acf-8ebb-f5a1fe0f1c5b)
 
 <hr>
 
