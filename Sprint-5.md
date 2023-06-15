@@ -34,7 +34,7 @@ Het footer component was al een aantal sprints terug gemaakt en tijdens het nach
 
 Zie hieronder de huidige footer code:
 
-```
+```js
 // Components
 import FooterNavMenu from "./FooterNavMenu";
 import SocialMediaIcons from "../../components/SocialMediaIcons";
