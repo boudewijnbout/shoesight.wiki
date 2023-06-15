@@ -35,7 +35,56 @@ Tijdens de meeting met onze opdrachtgever op 29 mei hebben wij aangegeven dat de
 
 **Incremental static regeneration**
 
-Voorbeeld van de funstuff slice code: 
+Tijdens het testen van de homepagina in de vorige sprint (sprint 2) kwamen wij erachter dat de homepagina niet werd geupdate op vercel als er een wijziging in prismic.io werd gedaan. Uiteindelijk hebben wij dit opgelost door onze standaard static site generation om te bouwen naar incremental static regeneration. Dit is een ingebouwde functionaliteit van NextJS waarbij (in ons geval) iedere 60 seconden door NextJS word gekeken of er een wijziging is aan een specifieke pagina of content op deze pagina. Als dit het geval is dan word automatisch op Vercel deze pagina opnieuw gebouwd, terwijl de rest van de website gecached blijft voor alle eindgebruikers. Indien er wel een wijziging is dan worden de cache weggehaald en word voor alle gebruikers die de website bezoeken de pagina met nieuwe content opnieuw ingeladen en weer gecached.
+
+Zie hieronder een stukje code hoe de homepagina er uitziet met ISR:
+
+```js
+import { SliceZone } from "@prismicio/react";
+import { createClient } from "../../prismicio";
+import { components } from "../slices";
+import Head from "next/head";
+
+const Page = ({ page, metaTitle, metaDescription }) => {
+  return (
+    <>
+      <Head>
+        <title>{metaTitle}</title>
+        <meta name="description" content={metaDescription} />
+      </Head>
+
+      <main>
+        <SliceZone slices={page.data.slices} components={components} />
+      </main>
+    </>
+  )
+};
+
+export default Page;
+
+export async function getStaticProps({ previewData }) {
+  const client = createClient({ previewData });
+  const page = await client.getByUID("homepage", "homepage", {
+    fetchLinks: [
+      "article.label, article.featuredimage, article.title, article.shortdescription, article.uid",
+    ],
+  });
+
+  return {
+    props: {
+      metaTitle: page.data.meta_title,
+      metaDescription: page.data.meta_description,
+      page,
+    },
+
+    revalidate: 60,
+  };
+}
+```
+
+Een ander grote issue die wij deze sprint hebben opgepakt is de `funStuff` sectie op de homepagina. Deze sectie hadden wij gedeeltelijk al eerder gebouwd, maar hier liepen wij in vast. Wij hebben samen met de opdrachtgever een nieuwe oplossing bedacht en deze gebouwd. In grote lijnen was dit exact dezelfde code, alleen de CSS was iets anders, maar dit was voor ons een stuk simpeler dan het oude ontwerp dat wij hadden gemaakt.
+
+Zie hieronder de code van de nieuwe funStuff slice: 
 
 ```js
 import { PrismicRichText } from "@prismicio/react";
@@ -77,13 +126,16 @@ const FunstuffSlice = ({ slice }) => {
 
 export default FunstuffSlice;
 ```
+
 <hr>
 
 ## 📤 Integreren 
+
+Het integreren van onze wijzigingen in deze sprint was als van ouds niets nieuws. Toen wij eenmaal ISR (Incremental Static Generation) hadden toegevoegd aan onze applicatie draaide ons project op Vercel als een zonnetje en hadden wij hier zo goed als geen omkijken meer naar.
 
 <hr>
 
 ## 🔬 Testen 
 
-Elk issue werd gecheckt door middel van een pull request. Daarnaast hebben wij in het team afgesproken om de issue lokaal te testen omdat je dan daadwerkelijk kan zien wat er veranderd is en of er nog dingen zijn die aangepast moeten worden.
+Elk issue werd gecheckt door middel van een pull request. Daarnaast hebben wij in het team afgesproken om de issue lokaal te testen omdat je dan daadwerkelijk kan zien wat er veranderd is en of er nog dingen zijn die aangepast moeten worden. Wij waren na het implementeren van ISR wel benieuwd geworden of dit ook echt zou werken, dus hebben wij toen de applicatie op Vercel stond een aantal keer expres de content in prismic.io gewijzigd en ISR werkte, de website werd aangepast, maar alleen de pagina waarop de content was veranderd, dus dit was super fijn!
 
