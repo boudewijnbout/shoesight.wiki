@@ -227,4 +227,4 @@ Om de afgemaakte issues van deze tweede sprint te integreren in de `main` branch
 
 ## 🔬 Testen
 
-Het testen tijdens deze sprint ging praktisch hetzelfde als in de vorige sprint, omdat wij nog bezig waren met het maken van globale/lokale componenten en slices die goed lokaal te testen waren als een teamgenoot een pull-request had aangemaakt.
+Tijdens het testen van de homepagina toen ons werk was samengevoegd en gepubliceerd stond op vercel kwamen wij achter een probleem: Bij een wijziging in prismic.io werd onze pagina niet geupdate. Al snel kwamen wij erachter dat dit kwam doordat wij `static site generation` hadden toegepast. In de volgende sprint (sprint 3) staat beschreven hoe wij dit hebben opgelost.
