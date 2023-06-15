@@ -38,6 +38,21 @@ In deze sprint hebben we alle onderdelen (slices) van de homepagina afgerond. Oo
 
 **Search results pagina (Finn)**
 
+## 💻 Figma prototypes
+
+**Detailpage**
+
+**Boudewijn**
+
+- [Prototype 1](https://www.figma.com/proto/1GyzsnhC7Qi6a8lG1acGMG/Shoesight-platform?type=design&node-id=1042-5&scaling=min-zoom&page-id=1042%3A2)
+- [Prototype 2](https://www.figma.com/proto/1GyzsnhC7Qi6a8lG1acGMG/Shoesight-platform?type=design&node-id=1042-66&scaling=min-zoom&page-id=1042%3A2)
+- [Prototype 3](https://www.figma.com/proto/1GyzsnhC7Qi6a8lG1acGMG/Shoesight-platform?type=design&node-id=1045-43&scaling=min-zoom&page-id=1042%3A2)
+
+**Shauri**
+
+- [Prototype 1](https://www.figma.com/proto/1GyzsnhC7Qi6a8lG1acGMG/Shoesight-platform?type=design&node-id=1062-2&scaling=scale-down-width&page-id=1042%3A2)
+- [Prototype 2](https://www.figma.com/proto/1GyzsnhC7Qi6a8lG1acGMG/Shoesight-platform?type=design&node-id=1062-96&scaling=scale-down-width&page-id=1042%3A2)  
+
 <hr>
 
 ## 🔧 Bouwen
