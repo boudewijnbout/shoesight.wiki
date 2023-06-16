@@ -41,6 +41,8 @@ In deze sprint hebben we alle onderdelen (slices) van de homepagina afgerond. Oo
 
 **Styleguide (Shauri)**
 
+[Styleguide schetsen](https://www.figma.com/file/eka6lC382TMU75t9RymbQI/Styleguide-shoesight?type=design&t=bSI7X1ChtvTNpDoI-0)
+
 **Search results pagina (Finn)**
 
 [Prototype](https://www.figma.com/file/nW7wGsUn94SK4viRvHRxOd/Shoesight-SearchResults-page?type=design&node-id=0-1&t=2BxFuomyGztmikYn-0)
